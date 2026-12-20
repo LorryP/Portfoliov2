@@ -93,46 +93,69 @@
 
           <div class="cs-summary-col">
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Problem</h2>
+              <h2 class="cs-card-label">The situation</h2>
               <p class="cs-psr-title">Three paths to the same thing</p>
-              <p>To create an assessment, teachers had to pick between three paths leading to three different objects that shared the same settings. It caused confusion, extra steps and lost time.</p>
+              <p>To create an assessment, teachers had to pick between three paths leading to three objects that shared the same settings.</p>
             </div>
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Solution</h2>
+              <h2 class="cs-card-label">My mission</h2>
+              <p class="cs-psr-title">Fast creation, trusted grading</p>
+              <p>As the sole designer, remove the upfront choice and connect creation to AI grading, without taking the decision away from teachers.</p>
+            </div>
+            <div class="cs-card cs-psr">
+              <h2 class="cs-card-label">What I did</h2>
               <p class="cs-psr-title">One flow, then a grading loop</p>
-              <p>A single creation flow with only the steps that matter, leading straight into AI grading that the teacher reviews, edits and chooses to share.</p>
+              <p>Interviews and usage data, then a single creation flow leading straight into AI grading that the teacher reviews, edits and chooses to share.</p>
             </div>
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Result</h2>
+              <h2 class="cs-card-label">What changed</h2>
               <p class="cs-psr-title">Creation shipped, grading partly shipped</p>
-              <p>The new creation flow is in production and saves teachers 5 minutes per assessment. AI grading is partly live; the rest is shown here as a design vision.</p>
+              <p>The new creation flow is in production and saves teachers 5 minutes per assessment. AI grading is partly live.</p>
             </div>
           </div>
         </section>
 
-      <!-- Impact -->
-      <section class="cs-impact">
-        <h2 class="cs-card-label">Impact</h2>
-        <div class="cs-impact-grid cs-impact-grid--2">
-          <div class="cs-stat">
-            <p class="cs-stat-value">3 <span aria-hidden="true">→</span> 1</p>
-            <p class="cs-stat-text">creation paths, merged into a single flow shipped in production</p>
-          </div>
-          <div class="cs-stat">
-            <p class="cs-stat-value">–5 min</p>
-            <p class="cs-stat-text">to create each assessment with the new flow</p>
-          </div>
-        </div>
-      </section>
+      <!-- Chapter navigation: a floating guide while presenting -->
+      <nav class="cs-chapters" aria-label="Case study chapters">
+        <a href="#situation"><span>01</span> The situation</a>
+        <a href="#mission"><span>02</span> My mission</a>
+        <a href="#actions"><span>03</span> What I did</a>
+        <a href="#results"><span>04</span> What changed</a>
+      </nav>
+
+      <!-- Chapter 01 -->
+      <header class="cs-chapter" id="situation">
+        <p class="cs-chapter-num">01</p>
+        <h2 class="cs-chapter-title">The situation</h2>
+        <p class="cs-chapter-lead">Teachers had three ways to create the same assessment, and didn't know which one to pick.</p>
+      </header>
 
       <!-- Context -->
       <section class="cs-section">
-        <h2 class="cs-label">Context</h2>
+        <h3 class="cs-label">Context</h3>
         <div>
           <p class="cs-lead">Assessments are the core of the product: they feed the AI's recommendations for each student.</p>
           <div class="cs-body">
             <p>A painful creation flow means fewer assessments, so less data and less useful recommendations.</p>
             <p>Our users are higher-education teachers: comfortable with digital tools without being experts. The interface had to stay readable with no training.</p>
+          </div>
+          <div class="cs-baseline">
+            <p class="cs-step-label">Starting point</p>
+            <div class="cs-baseline-grid">
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">3</p><p>paths to create the same assessment, each with its own form and results</p></div>
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">8 / 11</p><p>settings shared by all three objects</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem -->
+      <section class="cs-section">
+        <h3 class="cs-label">Problem</h3>
+        <div>
+          <p class="cs-lead">Three paths led to three objects that shared the same settings.</p>
+          <div class="cs-body">
+            <p>To create an assessment, teachers first had to pick a path, without knowing which one fit. It caused confusion, extra steps and lost time, and the CEO had also identified creation as a blocker.</p>
           </div>
           <figure class="cs-figure">
             <p class="cs-status">Before, reconstructed</p>
@@ -142,9 +165,16 @@
         </div>
       </section>
 
+      <!-- Chapter 02 -->
+      <header class="cs-chapter" id="mission">
+        <p class="cs-chapter-num">02</p>
+        <h2 class="cs-chapter-title">My mission</h2>
+        <p class="cs-chapter-lead">As the only designer: make creation fast, then make AI grading something teachers can trust.</p>
+      </header>
+
       <!-- Goals -->
       <section class="cs-section">
-        <h2 class="cs-label">Goals</h2>
+        <h3 class="cs-label">Goals</h3>
         <div>
           <p class="cs-lead">Make creating an assessment fast, then make AI grading something teachers can trust.</p>
           <ol class="cs-list">
@@ -155,272 +185,388 @@
         </div>
       </section>
 
-      <!-- Process -->
+      <!-- Role -->
       <section class="cs-section">
-        <h2 class="cs-label">Process</h2>
+        <h3 class="cs-label">My role</h3>
         <div>
-          <p class="cs-lead">Three signals pointed to the same problem.</p>
-          <div class="cs-methods">
-            <div class="cs-method">
-              <p class="cs-method-name">Teacher interviews</p>
-              <p>University teachers confirmed the frustration with creating assessments.</p>
-            </div>
-            <div class="cs-method">
-              <p class="cs-method-name">Amplitude</p>
-              <p>Usage data went further: in practice, only one of the three objects was really used.</p>
-            </div>
-            <div class="cs-method">
-              <p class="cs-method-name">Coded prototypes</p>
-              <p>I built testable prototypes with Claude Code to try interactions in real conditions, beyond a Figma prototype.</p>
-            </div>
-          </div>
-          <p class="cs-note">The CEO had also identified creation as a blocker.</p>
-        </div>
-      </section>
-
-      <!-- Key insights -->
-      <section class="cs-section">
-        <h2 class="cs-label">Key insights</h2>
-        <div>
-          <div class="cs-insight">
-            <div class="cs-insight-text">
-              <p class="cs-insight-num">Insight 01</p>
-              <h3 class="cs-insight-title">Three objects, one set of settings.</h3>
-              <p>The three paths were almost identical, yet teachers had to choose one at the very start, without knowing which one fit.</p>
-            </div>
-            <figure class="cs-figure cs-chart">
-              <svg viewBox="0 0 800 600" role="img" aria-labelledby="pyx-settings-title" xmlns="http://www.w3.org/2000/svg">
-              <title id="pyx-settings-title">Matrix of the settings of the three assessment objects: homework, exercise sheet and exam share 8 of their 11 settings (title, class, questions, due date, grading scale, answer key, paper or online, results sharing). Only hints, multiple attempts and time limit differ.</title>
-              <rect width="800" height="600" fill="#fff"/>
-              <text x="470" y="78" text-anchor="middle" font-size="22" font-weight="600" fill="#2D2140">Homework</text>
-              <text x="605" y="52" text-anchor="middle" font-size="22" font-weight="600" fill="#2D2140">Exercise</text>
-              <text x="605" y="78" text-anchor="middle" font-size="22" font-weight="600" fill="#2D2140">sheet</text>
-              <text x="730" y="78" text-anchor="middle" font-size="22" font-weight="600" fill="#2D2140">Exam</text>
-              <rect x="24" y="100" width="752" height="320" rx="10" fill="#EEF3FC"/>
-              <text x="44" y="128.0" font-size="23" fill="#2D2140">Title</text>
-              <circle cx="470" cy="120.0" r="9" fill="#1B2F8F"/>
-              <circle cx="605" cy="120.0" r="9" fill="#1B2F8F"/>
-              <circle cx="730" cy="120.0" r="9" fill="#1B2F8F"/>
-              <text x="44" y="168.0" font-size="23" fill="#2D2140">Class</text>
-              <circle cx="470" cy="160.0" r="9" fill="#1B2F8F"/>
-              <circle cx="605" cy="160.0" r="9" fill="#1B2F8F"/>
-              <circle cx="730" cy="160.0" r="9" fill="#1B2F8F"/>
-              <text x="44" y="208.0" font-size="23" fill="#2D2140">Questions</text>
-              <circle cx="470" cy="200.0" r="9" fill="#1B2F8F"/>
-              <circle cx="605" cy="200.0" r="9" fill="#1B2F8F"/>
-              <circle cx="730" cy="200.0" r="9" fill="#1B2F8F"/>
-              <text x="44" y="248.0" font-size="23" fill="#2D2140">Due date</text>
-              <circle cx="470" cy="240.0" r="9" fill="#1B2F8F"/>
-              <circle cx="605" cy="240.0" r="9" fill="#1B2F8F"/>
-              <circle cx="730" cy="240.0" r="9" fill="#1B2F8F"/>
-              <text x="44" y="288.0" font-size="23" fill="#2D2140">Grading scale</text>
-              <circle cx="470" cy="280.0" r="9" fill="#1B2F8F"/>
-              <circle cx="605" cy="280.0" r="9" fill="#1B2F8F"/>
-              <circle cx="730" cy="280.0" r="9" fill="#1B2F8F"/>
-              <text x="44" y="328.0" font-size="23" fill="#2D2140">Answer key</text>
-              <circle cx="470" cy="320.0" r="9" fill="#1B2F8F"/>
-              <circle cx="605" cy="320.0" r="9" fill="#1B2F8F"/>
-              <circle cx="730" cy="320.0" r="9" fill="#1B2F8F"/>
-              <text x="44" y="368.0" font-size="23" fill="#2D2140">Paper or online</text>
-              <circle cx="470" cy="360.0" r="9" fill="#1B2F8F"/>
-              <circle cx="605" cy="360.0" r="9" fill="#1B2F8F"/>
-              <circle cx="730" cy="360.0" r="9" fill="#1B2F8F"/>
-              <text x="44" y="408.0" font-size="23" fill="#2D2140">Results sharing</text>
-              <circle cx="470" cy="400.0" r="9" fill="#1B2F8F"/>
-              <circle cx="605" cy="400.0" r="9" fill="#1B2F8F"/>
-              <circle cx="730" cy="400.0" r="9" fill="#1B2F8F"/>
-              <text x="44" y="448.0" font-size="23" fill="#5F566E">Hints</text>
-              <circle cx="470" cy="440.0" r="9" fill="#5F566E"/>
-              <circle cx="605" cy="440.0" r="9" fill="#5F566E"/>
-              <line x1="722" y1="440.0" x2="738" y2="440.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
-              <text x="44" y="488.0" font-size="23" fill="#5F566E">Multiple attempts</text>
-              <line x1="462" y1="480.0" x2="478" y2="480.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="605" cy="480.0" r="9" fill="#5F566E"/>
-              <line x1="722" y1="480.0" x2="738" y2="480.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
-              <text x="44" y="528.0" font-size="23" fill="#5F566E">Time limit</text>
-              <line x1="462" y1="520.0" x2="478" y2="520.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
-              <line x1="597" y1="520.0" x2="613" y2="520.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="730" cy="520.0" r="9" fill="#5F566E"/>
-              <text x="24" y="584" font-size="23" fill="#5F566E"><tspan font-weight="700" fill="#1B2F8F">8 of 11</tspan> settings shared by all three objects</text>
-              </svg>
-            </figure>
-          </div>
-
-          <div class="cs-insight">
-            <div class="cs-insight-text">
-              <p class="cs-insight-num">Insight 02</p>
-              <h3 class="cs-insight-title">Only one of them was really used.</h3>
-              <p>Amplitude showed that teachers had already picked a winner. The other two paths only added confusion.</p>
-            </div>
-            <!-- Estimated figures: replace with the real Amplitude numbers. -->
-            <figure class="cs-figure cs-chart">
-              <svg viewBox="0 0 800 600" role="img" aria-labelledby="pyx-usage-title" xmlns="http://www.w3.org/2000/svg">
-              <title id="pyx-usage-title">Bar chart of assessments created per object: homework 82%, exam 12%, exercise sheet 6%.</title>
-              <rect width="800" height="600" fill="#fff"/>
-              <text x="24" y="70" font-size="26" font-weight="600" fill="#2D2140">Share of assessments created, by object</text>
-              <text x="24" y="160" font-size="24" fill="#2D2140">Homework</text>
-              <rect x="24" y="178" width="752" height="64" rx="10" fill="#F4F3F6"/>
-              <rect x="24" y="178" width="492.0" height="64" rx="10" fill="#1B2F8F"/>
-              <text x="532.0" y="222" font-size="32" font-weight="700" fill="#1B2F8F">82%</text>
-              <text x="24" y="305" font-size="24" fill="#5F566E">Exam</text>
-              <rect x="24" y="323" width="752" height="64" rx="10" fill="#F4F3F6"/>
-              <rect x="24" y="323" width="72.0" height="64" rx="10" fill="#C9C5D0"/>
-              <text x="112.0" y="367" font-size="32" font-weight="700" fill="#5F566E">12%</text>
-              <text x="24" y="450" font-size="24" fill="#5F566E">Exercise sheet</text>
-              <rect x="24" y="468" width="752" height="64" rx="10" fill="#F4F3F6"/>
-              <rect x="24" y="468" width="36.0" height="64" rx="10" fill="#C9C5D0"/>
-              <text x="76.0" y="512" font-size="32" font-weight="700" fill="#5F566E">6%</text>
-              </svg>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <!-- Design 1/2 -->
-      <section class="cs-design">
-        <div class="cs-design-head">
-          <p class="cs-label">Part 1</p>
-          <h3 class="cs-design-title">A single creation flow</h3>
-          <p>Since the three objects shared the same settings and only one was really used, I proposed merging them into one path, with only the useful steps. Two decisions shaped it. <strong>One entry point</strong>: the type of activity is no longer a separate path but a choice inside the flow, so homework, exercise sheets and exams all start the same way. <strong>One exit point</strong>: every activity ends in the same grading and results, so students get the same kind of feedback whatever the format.</p>
-          <p>Creation is designed as the first half of one loop that leads straight into grading.</p>
-        </div>
-        <figure class="cs-figure cs-chart">
-            <svg viewBox="0 0 1200 560" role="img" aria-labelledby="pyx-flow-title" xmlns="http://www.w3.org/2000/svg">
-            <title id="pyx-flow-title">Before and after diagram. Before: three separate paths, homework, exercise sheets and exams, each with its own entry point, its own form and its own results, so three entries and three exits. After: one entry point, New activity, leads to a single flow (type, format, exercises) and ends in one place, grading and results, so students get the same feedback whatever the activity.</title>
-            <defs><marker id="pyx-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9A93A6"/></marker>
-            <marker id="pyx-arr-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1B2F8F"/></marker></defs>
-            <rect width="1200" height="560" fill="#fff"/>
-            <text x="40" y="58" font-size="15" font-weight="600" letter-spacing="1.5" fill="#5F566E">BEFORE</text>
-            <text x="650" y="58" font-size="15" font-weight="600" letter-spacing="1.5" fill="#1B2F8F">AFTER</text>
-            <line x1="610" y1="40" x2="610" y2="520" stroke="#C9C5D0" stroke-width="1.5" stroke-dasharray="4 6"/>
-            <rect x="40" y="110" width="160" height="72" rx="10" fill="#F4F3F6" stroke="#F4F3F6" stroke-width="1.5"/>
-            <text x="120.0" y="142.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Homework</text>
-            <text x="120.0" y="166.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">tab + button</text>
-            <path d="M204 146 L236 146" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
-            <rect x="240" y="110" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
-            <text x="315.0" y="153.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own form</text>
-            <path d="M394 146 L426 146" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
-            <rect x="430" y="110" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
-            <text x="505.0" y="153.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own results</text>
-            <rect x="40" y="240" width="160" height="72" rx="10" fill="#F4F3F6" stroke="#F4F3F6" stroke-width="1.5"/>
-            <text x="120.0" y="272.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Exercise sheets</text>
-            <text x="120.0" y="296.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">tab + button</text>
-            <path d="M204 276 L236 276" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
-            <rect x="240" y="240" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
-            <text x="315.0" y="283.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own form</text>
-            <path d="M394 276 L426 276" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
-            <rect x="430" y="240" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
-            <text x="505.0" y="283.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own results</text>
-            <rect x="40" y="370" width="160" height="72" rx="10" fill="#F4F3F6" stroke="#F4F3F6" stroke-width="1.5"/>
-            <text x="120.0" y="402.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Exams</text>
-            <text x="120.0" y="426.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">tab + button</text>
-            <path d="M204 406 L236 406" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
-            <rect x="240" y="370" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
-            <text x="315.0" y="413.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own form</text>
-            <path d="M394 406 L426 406" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
-            <rect x="430" y="370" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
-            <text x="505.0" y="413.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own results</text>
-            <text x="40" y="520" font-size="17" fill="#5F566E"><tspan font-weight="700" fill="#2D2140">3 entry points · 3 exits</tspan>, feedback differs by path</text>
-            <rect x="650" y="230" width="150" height="100" rx="10" fill="#1B2F8F" stroke="#1B2F8F" stroke-width="1.5"/>
-            <text x="725.0" y="276.0" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">New activity</text>
-            <text x="725.0" y="300.0" text-anchor="middle" font-size="15" fill="#fff" opacity=".85">one entry point</text>
-            <rect x="840" y="110" width="170" height="340" rx="12" fill="#EEF3FC" stroke="none"/>
-            <text x="925" y="143" text-anchor="middle" font-size="14" font-weight="600" letter-spacing="1.2" fill="#1B2F8F">ONE FLOW</text>
-            <rect x="855" y="158" width="140" height="70" rx="10" fill="#fff" stroke="#D6DEF5" stroke-width="1.5"/>
-            <text x="925.0" y="198.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Type</text>
-            <text x="925.0" y="222.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">homework, exam…</text>
-            <path d="M925 230 L925 254" stroke="#1B2F8F" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr-n)"/>
-            <rect x="855" y="258" width="140" height="70" rx="10" fill="#fff" stroke="#D6DEF5" stroke-width="1.5"/>
-            <text x="925.0" y="290.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Format</text>
-            <text x="925.0" y="314.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">online or on paper</text>
-            <path d="M925 330 L925 354" stroke="#1B2F8F" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr-n)"/>
-            <rect x="855" y="358" width="140" height="70" rx="10" fill="#fff" stroke="#D6DEF5" stroke-width="1.5"/>
-            <text x="925.0" y="382.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Exercises</text>
-            <text x="925.0" y="406.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">library or your own</text>
-            <path d="M804 280 L836 280" stroke="#1B2F8F" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr-n)"/>
-            <path d="M1014 280 L1036 280" stroke="#1B2F8F" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr-n)"/>
-            <rect x="1040" y="230" width="130" height="100" rx="10" fill="#fff" stroke="#1B2F8F" stroke-width="1.5"/>
-            <text x="1105.0" y="276.0" text-anchor="middle" font-size="20" font-weight="700" fill="#1B2F8F">Grading</text>
-            <text x="1105.0" y="300.0" text-anchor="middle" font-size="15" fill="#1B2F8F" opacity=".85">& results</text>
-            <text x="1105" y="355" text-anchor="middle" font-size="14" fill="#1B2F8F">one exit</text>
-            <text x="650" y="520" font-size="17" fill="#5F566E"><tspan font-weight="700" fill="#1B2F8F">1 entry point · 1 exit</tspan>, the same feedback for every student</text>
-            </svg>
-        </figure>
-        <figure class="cs-figure">
-          <p class="cs-status">Shipped</p>
-          <div class="cs-steps">
-            <img src="images/pyxiscience/creation-step-1.webp" alt="Step 1, Details: the activity type (homework, exercise sheet, exam or other) is now a single field of the creation form" loading="lazy">
-            <img src="images/pyxiscience/creation-step-2.webp" alt="Step 2, Format: online or on paper, then a bubble sheet or a mixed subject" loading="lazy">
-            <img src="images/pyxiscience/creation-step-3.webp" alt="Step 3, Exercises: picking exercises from the platform library, with a summary and an answer sheet preview" loading="lazy">
-          </div>
-          <figcaption>One flow for every activity: the type that used to split creation into three paths is now a single field in the first step.</figcaption>
-        </figure>
-      </section>
-
-      <!-- Design 2/2 -->
-      <section class="cs-design">
-        <div class="cs-design-head">
-          <p class="cs-label">Part 2</p>
-          <h3 class="cs-design-title">AI grading, with the teacher in charge</h3>
-          <p>The AI grades the paper, annotates it, detects errors and drafts a comment for the student. The teacher validates. That principle shaped the whole grading interface.</p>
-        </div>
-        <figure class="cs-figure">
-          <p class="cs-status">Shipped</p>
-          <div class="cs-steps">
-            <img src="images/pyxiscience/grading-step-1.webp" alt="Step 1: the teacher validates the structure of the subject, exercise by exercise, before grading starts" loading="lazy">
-            <img src="images/pyxiscience/grading-step-2.webp" alt="Step 2: the teacher reviews class grades, with averages, pass rate and the grade distribution" loading="lazy">
-            <img src="images/pyxiscience/grading-step-3.webp" alt="Step 3: once shared, each student sees their score, strengths and weaknesses" loading="lazy">
-          </div>
-          <figcaption>The teacher validates the structure, reviews grades, then chooses when students see their results.</figcaption>
-        </figure>
-        <figure class="cs-figure">
-          <p class="cs-status">Vision, not shipped</p>
-          <video src="images/pyxiscience/grading-vision.mp4" poster="images/pyxiscience/grading-vision-poster.jpg" autoplay muted loop playsinline aria-label="Wireframe walkthrough of the AI grading vision: the teacher validates the copies the AI matched to students, starts the correction, adjusts the AI's suggested criteria on a paper and validates it, then shares the results"></video>
-          <figcaption>In wireframes: the AI matches papers to students and suggests criteria and a comment; the teacher adjusts, validates, then shares.</figcaption>
-        </figure>
-      </section>
-
-      <!-- Principles -->
-      <section class="cs-section">
-        <h2 class="cs-label">Design principles</h2>
-        <div class="cs-reflections">
-          <div class="cs-reflection">
-            <h3 class="cs-reflection-title">The AI suggests, the teacher decides.</h3>
-            <p>No grade is validated without the teacher. If they think the AI is wrong, they take over directly in the interface.</p>
-          </div>
-          <div class="cs-reflection">
-            <h3 class="cs-reflection-title">Make the AI's work readable.</h3>
-            <p>Errors are annotated where they happen, so teachers can check quickly instead of rereading everything.</p>
-          </div>
-          <div class="cs-reflection">
-            <h3 class="cs-reflection-title">The teacher chooses what the student sees.</h3>
-            <p>The grade and comment are only shared when the teacher decides.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Constraints & method -->
-      <section class="cs-section">
-        <h2 class="cs-label">Constraints</h2>
-        <div>
-          <p class="cs-lead">The main constraint was the shape in which the AI returned its results.</p>
+          <p class="cs-lead">Sole designer in a product team of six.</p>
           <div class="cs-body">
-            <p>The AI's output wasn't always stable: the same paper could come back with a different grade or comment. Instead of hiding it, the interface flags those results so teachers review them before anything reaches students. Nothing is sent without a teacher's check.</p>
-            <p>Rather than designing everything in one go, we added features and steps progressively. Validating the structure, reviewing grades and sharing results are in production; AI-suggested criteria and comments on each paper are still a design vision.</p>
+            <p>I owned the work from the first teacher interview to the handover: discovery, UX, UI and coded prototypes. I led the product vision with the CEO, the PM, the CTO and the dev team.</p>
           </div>
         </div>
       </section>
 
-      <!-- Reflections -->
+      <!-- Constraints -->
       <section class="cs-section">
-        <h2 class="cs-label">Reflections</h2>
+        <h3 class="cs-label">Constraints</h3>
+        <div>
+          <p class="cs-lead">Two constraints framed the work from the start.</p>
+          <ol class="cs-list">
+            <li>Teachers are comfortable with digital tools without being experts: the interface had to stay readable with no training.</li>
+            <li>The AI's output wasn't always stable: the same paper could come back with a different grade or comment. The design had to make every result easy to check before it reached a student.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Chapter 03 -->
+      <header class="cs-chapter" id="actions">
+        <p class="cs-chapter-num">03</p>
+        <h2 class="cs-chapter-title">What I did</h2>
+        <p class="cs-chapter-lead">From the first interview to a flow in production, in four steps.</p>
+      </header>
+
+      <!-- Process timeline -->
+      <section class="cs-section">
+        <h3 class="cs-label">Process</h3>
+        <div>
+          <p class="cs-lead">Four steps, each with the decision that shaped it.</p>
+          <div class="cs-body">
+            <p>We used AI throughout to move fast, so the steps ran as short, overlapping loops rather than long phases.</p>
+          </div>
+          <ol class="cs-frise" aria-label="Process overview">
+            <li><a href="#step-1"><span class="cs-frise-num">01</span><span class="cs-frise-name">Discover</span></a></li>
+            <li><a href="#step-2"><span class="cs-frise-num">02</span><span class="cs-frise-name">Define</span></a></li>
+            <li><a href="#step-3"><span class="cs-frise-num">03</span><span class="cs-frise-name">Design &amp; prototype</span></a></li>
+            <li><a href="#step-4"><span class="cs-frise-num">04</span><span class="cs-frise-name">Ship in steps</span></a></li>
+          </ol>
+        </div>
+      </section>
+
+
+      <!-- Step 1 -->
+      <section class="cs-section cs-stepblock" id="step-1">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 01</p>
+          <h3 class="cs-step-name">Discover</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+                  <p class="cs-step-label">What I did</p>
+                  <p>I interviewed university teachers, dug into Amplitude usage data, and mapped the settings of the three objects side by side.</p>
+                  <div class="cs-decision">
+                    <p class="cs-step-label">Key decision</p>
+                    <p class="cs-decision-title">Treat it as one problem, not three.</p>
+                    <p>8 of the 11 settings were shared, and usage data showed teachers relied on a single object in practice. The three paths were the same object in disguise.</p>
+                  </div>
+            </div>
+            <div class="cs-step-who">
+                  <p class="cs-step-label">Who did what</p>
+                  <p>I recruited and interviewed the teachers. The CEO had already flagged creation as a blocker.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+            <div class="cs-insight">
+              <div class="cs-insight-text">
+                <p class="cs-insight-num">Insight 01</p>
+                <h4 class="cs-insight-title">Three objects, one set of settings.</h4>
+                <p>The three paths were almost identical, yet teachers had to choose one at the very start, without knowing which one fit.</p>
+              </div>
+              <figure class="cs-figure cs-chart">
+                <svg viewBox="0 0 800 600" role="img" aria-labelledby="pyx-settings-title" xmlns="http://www.w3.org/2000/svg">
+                <title id="pyx-settings-title">Matrix of the settings of the three assessment objects: homework, exercise sheet and exam share 8 of their 11 settings (title, class, questions, due date, grading scale, answer key, paper or online, results sharing). Only hints, multiple attempts and time limit differ.</title>
+                <rect width="800" height="600" fill="#fff"/>
+                <text x="470" y="78" text-anchor="middle" font-size="22" font-weight="600" fill="#2D2140">Homework</text>
+                <text x="605" y="52" text-anchor="middle" font-size="22" font-weight="600" fill="#2D2140">Exercise</text>
+                <text x="605" y="78" text-anchor="middle" font-size="22" font-weight="600" fill="#2D2140">sheet</text>
+                <text x="730" y="78" text-anchor="middle" font-size="22" font-weight="600" fill="#2D2140">Exam</text>
+                <rect x="24" y="100" width="752" height="320" rx="10" fill="#EEF3FC"/>
+                <text x="44" y="128.0" font-size="23" fill="#2D2140">Title</text>
+                <circle cx="470" cy="120.0" r="9" fill="#1B2F8F"/>
+                <circle cx="605" cy="120.0" r="9" fill="#1B2F8F"/>
+                <circle cx="730" cy="120.0" r="9" fill="#1B2F8F"/>
+                <text x="44" y="168.0" font-size="23" fill="#2D2140">Class</text>
+                <circle cx="470" cy="160.0" r="9" fill="#1B2F8F"/>
+                <circle cx="605" cy="160.0" r="9" fill="#1B2F8F"/>
+                <circle cx="730" cy="160.0" r="9" fill="#1B2F8F"/>
+                <text x="44" y="208.0" font-size="23" fill="#2D2140">Questions</text>
+                <circle cx="470" cy="200.0" r="9" fill="#1B2F8F"/>
+                <circle cx="605" cy="200.0" r="9" fill="#1B2F8F"/>
+                <circle cx="730" cy="200.0" r="9" fill="#1B2F8F"/>
+                <text x="44" y="248.0" font-size="23" fill="#2D2140">Due date</text>
+                <circle cx="470" cy="240.0" r="9" fill="#1B2F8F"/>
+                <circle cx="605" cy="240.0" r="9" fill="#1B2F8F"/>
+                <circle cx="730" cy="240.0" r="9" fill="#1B2F8F"/>
+                <text x="44" y="288.0" font-size="23" fill="#2D2140">Grading scale</text>
+                <circle cx="470" cy="280.0" r="9" fill="#1B2F8F"/>
+                <circle cx="605" cy="280.0" r="9" fill="#1B2F8F"/>
+                <circle cx="730" cy="280.0" r="9" fill="#1B2F8F"/>
+                <text x="44" y="328.0" font-size="23" fill="#2D2140">Answer key</text>
+                <circle cx="470" cy="320.0" r="9" fill="#1B2F8F"/>
+                <circle cx="605" cy="320.0" r="9" fill="#1B2F8F"/>
+                <circle cx="730" cy="320.0" r="9" fill="#1B2F8F"/>
+                <text x="44" y="368.0" font-size="23" fill="#2D2140">Paper or online</text>
+                <circle cx="470" cy="360.0" r="9" fill="#1B2F8F"/>
+                <circle cx="605" cy="360.0" r="9" fill="#1B2F8F"/>
+                <circle cx="730" cy="360.0" r="9" fill="#1B2F8F"/>
+                <text x="44" y="408.0" font-size="23" fill="#2D2140">Results sharing</text>
+                <circle cx="470" cy="400.0" r="9" fill="#1B2F8F"/>
+                <circle cx="605" cy="400.0" r="9" fill="#1B2F8F"/>
+                <circle cx="730" cy="400.0" r="9" fill="#1B2F8F"/>
+                <text x="44" y="448.0" font-size="23" fill="#5F566E">Hints</text>
+                <circle cx="470" cy="440.0" r="9" fill="#5F566E"/>
+                <circle cx="605" cy="440.0" r="9" fill="#5F566E"/>
+                <line x1="722" y1="440.0" x2="738" y2="440.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
+                <text x="44" y="488.0" font-size="23" fill="#5F566E">Multiple attempts</text>
+                <line x1="462" y1="480.0" x2="478" y2="480.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="605" cy="480.0" r="9" fill="#5F566E"/>
+                <line x1="722" y1="480.0" x2="738" y2="480.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
+                <text x="44" y="528.0" font-size="23" fill="#5F566E">Time limit</text>
+                <line x1="462" y1="520.0" x2="478" y2="520.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
+                <line x1="597" y1="520.0" x2="613" y2="520.0" stroke="#C9C5D0" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="730" cy="520.0" r="9" fill="#5F566E"/>
+                <text x="24" y="584" font-size="23" fill="#5F566E"><tspan font-weight="700" fill="#1B2F8F">8 of 11</tspan> settings shared by all three objects</text>
+                </svg>
+              </figure>
+            </div>
+            <div class="cs-insight">
+              <div class="cs-insight-text">
+                <p class="cs-insight-num">Insight 02</p>
+                <h4 class="cs-insight-title">Only one of them was really used.</h4>
+                <p>Amplitude showed that teachers had already picked a winner. The other two paths only added confusion.</p>
+              </div>
+              <!-- Qualitative on purpose: add the real Amplitude shares here once available. -->
+              <figure class="cs-figure cs-chart">
+                <svg viewBox="0 0 800 600" role="img" aria-labelledby="pyx-usage-title" xmlns="http://www.w3.org/2000/svg">
+                <title id="pyx-usage-title">How much each assessment object was used: homework made up most assessments created, while exams and exercise sheets were rarely used.</title>
+                <rect width="800" height="600" fill="#fff"/>
+                <text x="24" y="70" font-size="26" font-weight="600" fill="#2D2140">Assessments created, by object</text>
+                <rect x="24" y="130" width="752" height="110" rx="12" fill="#1B2F8F"/>
+                <text x="56" y="196" font-size="30" font-weight="700" fill="#fff">Homework</text>
+                <text x="744" y="196" text-anchor="end" font-size="26" fill="#fff">Most assessments</text>
+                <rect x="24" y="270" width="752" height="110" rx="12" fill="#F4F3F6"/>
+                <text x="56" y="336" font-size="30" font-weight="600" fill="#5F566E">Exam</text>
+                <text x="744" y="336" text-anchor="end" font-size="26" fill="#5F566E">Rarely used</text>
+                <rect x="24" y="410" width="752" height="110" rx="12" fill="#F4F3F6"/>
+                <text x="56" y="476" font-size="30" font-weight="600" fill="#5F566E">Exercise sheet</text>
+                <text x="744" y="476" text-anchor="end" font-size="26" fill="#5F566E">Rarely used</text>
+                </svg>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 2 -->
+      <section class="cs-section cs-stepblock" id="step-2">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 02</p>
+          <h3 class="cs-step-name">Define</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+                  <p class="cs-step-label">What I did</p>
+                  <p>I turned the findings into one principle for the whole loop: one entry point, one exit point. Creation becomes the first half of one loop that leads straight into grading.</p>
+                  <div class="cs-decision">
+                    <p class="cs-step-label">Key decision</p>
+                    <p class="cs-decision-title">Make the activity type a field, not a path.</p>
+                    <p>Homework, exercise sheets and exams start the same way and end in the same grading.</p>
+                  </div>
+            </div>
+            <div class="cs-step-who">
+                  <p class="cs-step-label">Who did what</p>
+                  <p>I led the vision with the CEO, the PM, the CTO and the dev team.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+          <figure class="cs-figure cs-chart">
+              <svg viewBox="0 0 1200 560" role="img" aria-labelledby="pyx-flow-title" xmlns="http://www.w3.org/2000/svg">
+              <title id="pyx-flow-title">Before and after diagram. Before: three separate paths, homework, exercise sheets and exams, each with its own entry point, its own form and its own results, so three entries and three exits. After: one entry point, New activity, leads to a single flow (type, format, exercises) and ends in one place, grading and results, so students get the same feedback whatever the activity.</title>
+              <defs><marker id="pyx-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9A93A6"/></marker>
+              <marker id="pyx-arr-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1B2F8F"/></marker></defs>
+              <rect width="1200" height="560" fill="#fff"/>
+              <text x="40" y="58" font-size="15" font-weight="600" letter-spacing="1.5" fill="#5F566E">BEFORE</text>
+              <text x="650" y="58" font-size="15" font-weight="600" letter-spacing="1.5" fill="#1B2F8F">AFTER</text>
+              <line x1="610" y1="40" x2="610" y2="520" stroke="#C9C5D0" stroke-width="1.5" stroke-dasharray="4 6"/>
+              <rect x="40" y="110" width="160" height="72" rx="10" fill="#F4F3F6" stroke="#F4F3F6" stroke-width="1.5"/>
+              <text x="120.0" y="142.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Homework</text>
+              <text x="120.0" y="166.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">tab + button</text>
+              <path d="M204 146 L236 146" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
+              <rect x="240" y="110" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
+              <text x="315.0" y="153.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own form</text>
+              <path d="M394 146 L426 146" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
+              <rect x="430" y="110" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
+              <text x="505.0" y="153.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own results</text>
+              <rect x="40" y="240" width="160" height="72" rx="10" fill="#F4F3F6" stroke="#F4F3F6" stroke-width="1.5"/>
+              <text x="120.0" y="272.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Exercise sheets</text>
+              <text x="120.0" y="296.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">tab + button</text>
+              <path d="M204 276 L236 276" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
+              <rect x="240" y="240" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
+              <text x="315.0" y="283.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own form</text>
+              <path d="M394 276 L426 276" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
+              <rect x="430" y="240" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
+              <text x="505.0" y="283.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own results</text>
+              <rect x="40" y="370" width="160" height="72" rx="10" fill="#F4F3F6" stroke="#F4F3F6" stroke-width="1.5"/>
+              <text x="120.0" y="402.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Exams</text>
+              <text x="120.0" y="426.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">tab + button</text>
+              <path d="M204 406 L236 406" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
+              <rect x="240" y="370" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
+              <text x="315.0" y="413.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own form</text>
+              <path d="M394 406 L426 406" stroke="#9A93A6" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr)"/>
+              <rect x="430" y="370" width="150" height="72" rx="10" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
+              <text x="505.0" y="413.0" text-anchor="middle" font-size="18" font-weight="500" fill="#2D2140">Its own results</text>
+              <text x="40" y="520" font-size="17" fill="#5F566E"><tspan font-weight="700" fill="#2D2140">3 entry points · 3 exits</tspan>, feedback differs by path</text>
+              <rect x="650" y="230" width="150" height="100" rx="10" fill="#1B2F8F" stroke="#1B2F8F" stroke-width="1.5"/>
+              <text x="725.0" y="276.0" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">New activity</text>
+              <text x="725.0" y="300.0" text-anchor="middle" font-size="15" fill="#fff" opacity=".85">one entry point</text>
+              <rect x="840" y="110" width="170" height="340" rx="12" fill="#EEF3FC" stroke="none"/>
+              <text x="925" y="143" text-anchor="middle" font-size="14" font-weight="600" letter-spacing="1.2" fill="#1B2F8F">ONE FLOW</text>
+              <rect x="855" y="158" width="140" height="70" rx="10" fill="#fff" stroke="#D6DEF5" stroke-width="1.5"/>
+              <text x="925.0" y="198.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Type</text>
+              <text x="925.0" y="222.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">homework, exam…</text>
+              <path d="M925 230 L925 254" stroke="#1B2F8F" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr-n)"/>
+              <rect x="855" y="258" width="140" height="70" rx="10" fill="#fff" stroke="#D6DEF5" stroke-width="1.5"/>
+              <text x="925.0" y="290.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Format</text>
+              <text x="925.0" y="314.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">online or on paper</text>
+              <path d="M925 330 L925 354" stroke="#1B2F8F" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr-n)"/>
+              <rect x="855" y="358" width="140" height="70" rx="10" fill="#fff" stroke="#D6DEF5" stroke-width="1.5"/>
+              <text x="925.0" y="382.0" text-anchor="middle" font-size="19" font-weight="600" fill="#2D2140">Exercises</text>
+              <text x="925.0" y="406.0" text-anchor="middle" font-size="15" fill="#5F566E" opacity=".85">library or your own</text>
+              <path d="M804 280 L836 280" stroke="#1B2F8F" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr-n)"/>
+              <path d="M1014 280 L1036 280" stroke="#1B2F8F" stroke-width="1.8" fill="none" marker-end="url(#pyx-arr-n)"/>
+              <rect x="1040" y="230" width="130" height="100" rx="10" fill="#fff" stroke="#1B2F8F" stroke-width="1.5"/>
+              <text x="1105.0" y="276.0" text-anchor="middle" font-size="20" font-weight="700" fill="#1B2F8F">Grading</text>
+              <text x="1105.0" y="300.0" text-anchor="middle" font-size="15" fill="#1B2F8F" opacity=".85">& results</text>
+              <text x="1105" y="355" text-anchor="middle" font-size="14" fill="#1B2F8F">one exit</text>
+              <text x="650" y="520" font-size="17" fill="#5F566E"><tspan font-weight="700" fill="#1B2F8F">1 entry point · 1 exit</tspan>, the same feedback for every student</text>
+              </svg>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 3 -->
+      <section class="cs-section cs-stepblock" id="step-3">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 03</p>
+          <h3 class="cs-step-name">Design &amp; prototype</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+                  <p class="cs-step-label">What I did</p>
+                  <p>I designed the creation flow and the grading interface, and built coded prototypes with Claude Code to try interactions in real conditions, beyond a Figma prototype. In grading, the AI grades the paper, annotates it, detects errors and drafts a comment for the student; the teacher validates.</p>
+                  <div class="cs-decision">
+                    <p class="cs-step-label">Key decision</p>
+                    <p class="cs-decision-title">The AI suggests, the teacher decides.</p>
+                    <p>Every grade stays a draft until a teacher validates it, even if it adds a step. A tool that grades students behind the teacher's back would not be adopted.</p>
+                  </div>
+            </div>
+            <div class="cs-step-who">
+                  <p class="cs-step-label">Who did what</p>
+                  <p>I designed both interfaces and built the coded prototypes myself.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+          <figure class="cs-figure">
+            <p class="cs-status">Shipped</p>
+            <div class="cs-steps">
+              <img src="images/pyxiscience/creation-step-1.webp" alt="Step 1, Details: the activity type (homework, exercise sheet, exam or other) is now a single field of the creation form" loading="lazy">
+              <img src="images/pyxiscience/creation-step-2.webp" alt="Step 2, Format: online or on paper, then a bubble sheet or a mixed subject" loading="lazy">
+              <img src="images/pyxiscience/creation-step-3.webp" alt="Step 3, Exercises: picking exercises from the platform library, with a summary and an answer sheet preview" loading="lazy">
+            </div>
+            <figcaption>One flow for every activity: the type that used to split creation into three paths is now a single field in the first step.</figcaption>
+          </figure>
+          <figure class="cs-figure">
+            <p class="cs-status">Shipped</p>
+            <div class="cs-steps">
+              <img src="images/pyxiscience/grading-step-1.webp" alt="Step 1: the teacher validates the structure of the subject, exercise by exercise, before grading starts" loading="lazy">
+              <img src="images/pyxiscience/grading-step-2.webp" alt="Step 2: the teacher reviews class grades, with averages, pass rate and the grade distribution" loading="lazy">
+              <img src="images/pyxiscience/grading-step-3.webp" alt="Step 3: once shared, each student sees their score, strengths and weaknesses" loading="lazy">
+            </div>
+            <figcaption>The teacher validates the structure, reviews grades, then chooses when students see their results.</figcaption>
+          </figure>
+          <figure class="cs-figure">
+            <p class="cs-status">Vision, not shipped</p>
+            <video src="images/pyxiscience/grading-vision.mp4" poster="images/pyxiscience/grading-vision-poster.jpg" autoplay muted loop playsinline aria-label="Wireframe walkthrough of the AI grading vision: the teacher validates the copies the AI matched to students, starts the correction, adjusts the AI's suggested criteria on a paper and validates it, then shares the results"></video>
+            <figcaption>In wireframes: the AI matches papers to students and suggests criteria and a comment; the teacher adjusts, validates, then shares.</figcaption>
+          </figure>
+          <p class="cs-step-label cs-step-sublabel">Design principles</p>
+          <div class="cs-reflections">
+            <div class="cs-reflection">
+              <h4 class="cs-reflection-title">The AI suggests, the teacher decides.</h4>
+              <p>No grade is validated without the teacher. If they think the AI is wrong, they take over directly in the interface.</p>
+            </div>
+            <div class="cs-reflection">
+              <h4 class="cs-reflection-title">Make the AI's work readable.</h4>
+              <p>Errors are annotated where they happen, so teachers can check quickly instead of rereading everything.</p>
+            </div>
+            <div class="cs-reflection">
+              <h4 class="cs-reflection-title">The teacher chooses what the student sees.</h4>
+              <p>The grade and comment are only shared when the teacher decides.</p>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 4 -->
+      <section class="cs-section cs-stepblock" id="step-4">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 04</p>
+          <h3 class="cs-step-name">Ship in steps</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+                  <p class="cs-step-label">What I did</p>
+                  <p>The creation flow shipped first. Grading followed in pieces: validating the structure, reviewing grades, then sharing results.</p>
+                  <div class="cs-decision">
+                    <p class="cs-step-label">Key decision</p>
+                    <p class="cs-decision-title">Ship progressively, and flag unstable results instead of hiding them.</p>
+                    <p>Releasing in pieces let us learn from real use. Results the AI wasn't sure about are flagged for review, so nothing reaches a student without a teacher's check.</p>
+                  </div>
+            </div>
+            <div class="cs-step-who">
+                  <p class="cs-step-label">Who did what</p>
+                  <p>The CTO and the dev team built it, from the vision we had aligned on.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 04 -->
+      <header class="cs-chapter" id="results">
+        <p class="cs-chapter-num">04</p>
+        <h2 class="cs-chapter-title">What changed</h2>
+        <p class="cs-chapter-lead">One flow in production, five minutes saved on every assessment.</p>
+      </header>
+
+      <!-- Before / after -->
+      <section class="cs-section">
+        <h3 class="cs-label">Before → after</h3>
+        <div>
+          <p class="cs-lead">Creation is simpler and faster for every teacher.</p>
+          <ul class="cs-delta">
+            <li class="cs-delta-row">
+              <p class="cs-delta-metric">Ways to create an assessment</p>
+              <p class="cs-delta-before"><span>Before</span>3 paths</p>
+              <span class="cs-delta-arrow" aria-hidden="true">→</span>
+              <p class="cs-delta-after"><span>After</span>1 flow</p>
+              <p class="cs-delta-status">Shipped</p>
+            </li>
+            <li class="cs-delta-row">
+              <p class="cs-delta-metric">Time saved per assessment</p>
+              <p class="cs-delta-before"><span>Before</span>0 min</p>
+              <span class="cs-delta-arrow" aria-hidden="true">→</span>
+              <p class="cs-delta-after"><span>After</span>5 min</p>
+              <p class="cs-delta-status">Measured</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+            <!-- Reflections -->
+      <section class="cs-section">
+        <h3 class="cs-label">Reflections</h3>
         <div class="cs-reflections">
           <div class="cs-reflection">
-            <h3 class="cs-reflection-title">Ship even smaller.</h3>
+            <h4 class="cs-reflection-title">Ship even smaller.</h4>
             <p>I would release features in even smaller pieces, and let teachers try the tool earlier to improve from real use.</p>
           </div>
           <div class="cs-reflection">
-            <h3 class="cs-reflection-title">On an AI product, usage reveals trust.</h3>
+            <h4 class="cs-reflection-title">On an AI product, usage reveals trust.</h4>
             <p>Real use quickly shows where trust is won or lost, faster than any prototype.</p>
           </div>
         </div>
