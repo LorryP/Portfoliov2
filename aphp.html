@@ -14,7 +14,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/case-study.css">
-  <style>.cs-design-head div > p + p { margin-top: 1rem; }</style>
 </head>
 <body>
 
@@ -87,45 +86,45 @@
 
           <div class="cs-summary-col">
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Problem</h2>
+              <h2 class="cs-card-label">The situation</h2>
               <p class="cs-psr-title">Specs, a first draft, and a deadline</p>
-              <p>The project had detailed business specs and a first AI-generated draft, but no complete screens. Development was due to start early 2027, and the one in-house designer had little time to give.</p>
+              <p>The project had detailed business specs and a first AI-generated draft, but no complete screens. Development was due to start early 2027.</p>
             </div>
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Solution</h2>
+              <h2 class="cs-card-label">My mission</h2>
+              <p class="cs-psr-title">Screens developers can build from</p>
+              <p>As the only designer on the mission, cover every role in the specs, test with real staff before development, and leave a handover that works without me.</p>
+            </div>
+            <div class="cs-card cs-psr">
+              <h2 class="cs-card-label">What I did</h2>
               <p class="cs-psr-title">Journeys by role, tested on the ground</p>
               <p>One app whose interface adapts to each role, tested with real staff in hospitals from week one, with wording reworked for doctors and every screen annotated for developers.</p>
             </div>
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Result</h2>
+              <h2 class="cs-card-label">What changed</h2>
               <p class="cs-psr-title">Ready for development</p>
-              <p>432 screens and clickable prototypes for 13 profiles, validated by the business teams and handed over with audits and open questions. Development starts in 2027; the app is not in production yet.</p>
+              <p>432 screens and clickable prototypes for 13 profiles, validated by the business teams and handed over with audits and open questions. The app is not in production yet.</p>
             </div>
           </div>
         </section>
 
-      <!-- Impact -->
-      <section class="cs-impact">
-        <h2 class="cs-card-label">Impact</h2>
-        <div class="cs-impact-grid">
-          <div class="cs-stat">
-            <p class="cs-stat-value">432</p>
-            <p class="cs-stat-text">screens for 13 profiles, in 6 weeks half-time</p>
-          </div>
-          <div class="cs-stat">
-            <p class="cs-stat-value">40</p>
-            <p class="cs-stat-text">user testing sessions in two hospitals, over four days</p>
-          </div>
-          <div class="cs-stat">
-            <p class="cs-stat-value">8 / 9</p>
-            <p class="cs-stat-text">testers gave the top score to “lets me do what I need to do”</p>
-          </div>
-        </div>
-      </section>
+      <!-- Chapter navigation: a floating guide while presenting -->
+      <nav class="cs-chapters" aria-label="Case study chapters">
+        <a href="#situation"><span>01</span> The situation</a>
+        <a href="#mission"><span>02</span> My mission</a>
+        <a href="#actions"><span>03</span> What I did</a>
+        <a href="#results"><span>04</span> What changed</a>
+      </nav>
 
-      <!-- Context -->
-      <section class="cs-section">
-        <h2 class="cs-label">Context</h2>
+      <!-- Chapter 01 -->
+      <header class="cs-chapter" id="situation">
+        <p class="cs-chapter-num">01</p>
+        <h2 class="cs-chapter-title">The situation</h2>
+        <p class="cs-chapter-lead">Every year, each AP-HP employee has a review with their manager. Until now, much of it happened on paper.</p>
+      </header>
+
+<section class="cs-section">
+        <h3 class="cs-label">Context</h3>
         <div>
           <p class="cs-lead">Every year, each AP-HP employee has a review with their manager. Until now, much of it happened on paper.</p>
           <div class="cs-body">
@@ -133,12 +132,36 @@
             <p>Around that circuit sit many other roles: second-level managers, local HR with or without approval rights, medical affairs, central HR, training leads, senior management. Each sees different data and has different rights.</p>
             <p>The review template itself was set by the institution and validated in working groups. My job was not to change the content, only the tool.</p>
           </div>
+          <div class="cs-baseline">
+            <p class="cs-step-label">Starting point</p>
+            <div class="cs-baseline-grid">
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">13</p><p>profiles to cover, each with its own data and rights</p></div>
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">0</p><p>complete screens: specs and a first AI draft only</p></div>
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">70%</p><p>of annual reviews contained errors</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Problem -->
+      <section class="cs-section">
+        <h3 class="cs-label">Problem</h3>
+        <div>
+          <p class="cs-lead">Specs, a first draft, and a deadline.</p>
+          <div class="cs-body">
+            <p>The project had detailed business specs and a first AI-generated draft, but no complete screens. Development was due to start early 2027, and the one in-house designer had little time to give.</p>
+          </div>
         </div>
       </section>
 
-      <!-- Goals -->
-      <section class="cs-section">
-        <h2 class="cs-label">Goals</h2>
+      <!-- Chapter 02 -->
+      <header class="cs-chapter" id="mission">
+        <p class="cs-chapter-num">02</p>
+        <h2 class="cs-chapter-title">My mission</h2>
+        <p class="cs-chapter-lead">In 6 weeks half-time, give developers screens they can build from, checked with the people who will use them.</p>
+      </header>
+
+<section class="cs-section">
+        <h3 class="cs-label">Goals</h3>
         <div>
           <p class="cs-lead">Give developers screens they can build from, checked with the people who will use them.</p>
           <ol class="cs-list">
@@ -148,38 +171,78 @@
           </ol>
         </div>
       </section>
-
-      <!-- Process -->
+      <!-- Role -->
       <section class="cs-section">
-        <h2 class="cs-label">Process</h2>
+        <h3 class="cs-label">My role</h3>
         <div>
-          <p class="cs-lead">Design, test and fix in short loops, with the business teams in every loop.</p>
-          <div class="cs-methods">
-            <div class="cs-method">
-              <p class="cs-method-name">Field testing</p>
-              <p>40 sessions in hospitals: staff, managers and doctors on a clickable prototype, thinking aloud, with printed observation sheets and anonymous tester codes.</p>
-            </div>
-            <div class="cs-method">
-              <p class="cs-method-name">Business reviews</p>
-              <p>Working sessions with HR and medical affairs to review each journey screen by screen and settle wording, rights and required fields.</p>
-            </div>
-            <div class="cs-method">
-              <p class="cs-method-name">Audits</p>
-              <p>End-of-project audits of the mockups against the specs and the AP-HP design system, so nothing blocking reached developers unnoticed.</p>
-            </div>
+          <p class="cs-lead">Freelance Product Designer, the only designer on the mission.</p>
+          <div class="cs-body">
+            <p>I took over the design for 6 weeks half-time, working with the HR and medical affairs business owners, and the IT department's designers and developers.</p>
           </div>
-          <p class="cs-note">The IT department chose to work only in Claude Design, without Figma. All 432 screens and the prototypes were built there.</p>
         </div>
       </section>
 
-      <!-- Key insights -->
+      <!-- Constraints -->
       <section class="cs-section">
-        <h2 class="cs-label">Key insights</h2>
+        <h3 class="cs-label">Constraints</h3>
         <div>
-          <div class="cs-insight">
+          <p class="cs-lead">Three constraints framed the work.</p>
+          <ol class="cs-list">
+            <li>The review template was set by the institution: my job was to change the tool, not the content.</li>
+            <li>The IT department chose to work only in Claude Design, without Figma. All 432 screens and the prototypes were built there.</li>
+            <li>Development was due to start early 2027, so the handover had to work without me.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Chapter 03 -->
+      <header class="cs-chapter" id="actions">
+        <p class="cs-chapter-num">03</p>
+        <h2 class="cs-chapter-title">What I did</h2>
+        <p class="cs-chapter-lead">Design, test and fix in short loops, with the business teams in every loop.</p>
+      </header>
+
+      <!-- Process -->
+      <section class="cs-section">
+        <h3 class="cs-label">Process</h3>
+        <div>
+          <p class="cs-lead">Four steps, each with the decision that shaped it.</p>
+          <ol class="cs-frise" style="--steps: 4;" aria-label="Process overview">
+            <li><a href="#step-1"><span class="cs-frise-num">01</span><span class="cs-frise-name">Test on the ground</span></a></li>
+            <li><a href="#step-2"><span class="cs-frise-num">02</span><span class="cs-frise-name">Shape the app by role</span></a></li>
+            <li><a href="#step-3"><span class="cs-frise-num">03</span><span class="cs-frise-name">Clarify the end of the circuit</span></a></li>
+            <li><a href="#step-4"><span class="cs-frise-num">04</span><span class="cs-frise-name">Hand over</span></a></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Step 1 -->
+      <section class="cs-section cs-stepblock" id="step-1">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 01</p>
+          <h3 class="cs-step-name">Test on the ground</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>40 sessions in two hospitals over four days: staff, managers and doctors on a clickable prototype, thinking aloud, with printed observation sheets and anonymous tester codes.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Test what each step commits you to, not only whether people can complete it.</p>
+                <p>Usability scores were high, while the end of the circuit was misunderstood. The problem was the meaning of the steps, not the screens.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I ran the sessions. The business owners helped recruit testers in the two hospitals.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<div class="cs-insight">
             <div class="cs-insight-text">
               <p class="cs-insight-num">Insight 01</p>
-              <h3 class="cs-insight-title">The screens worked. The meaning of the steps didn’t.</h3>
+              <h4 class="cs-insight-title">The screens worked. The meaning of the steps didn’t.</h4>
               <p>Testers found the tool easy to use. But at the end of the circuit, most didn’t understand what HR approval was, and read “sign” as “agree”. The problem wasn’t the interface, it was what each step commits you to.</p>
             </div>
             <figure class="cs-figure cs-chart">
@@ -202,11 +265,10 @@
               </svg>
             </figure>
           </div>
-
-          <div class="cs-insight">
+<div class="cs-insight">
             <div class="cs-insight-text">
               <p class="cs-insight-num">Insight 02</p>
-              <h3 class="cs-insight-title">For doctors, words carry institutional weight.</h3>
+              <h4 class="cs-insight-title">For doctors, words carry institutional weight.</h4>
               <p>A review tool built for nursing staff speaks the language of HR. With doctors, words like “evaluation” or “summons” set people on edge before they even click. We changed the vocabulary of the whole medical side.</p>
             </div>
             <figure class="cs-figure cs-chart">
@@ -237,11 +299,10 @@
               </svg>
             </figure>
           </div>
-
-          <div class="cs-insight">
+<div class="cs-insight">
             <div class="cs-insight-text">
               <p class="cs-insight-num">Insight 03</p>
-              <h3 class="cs-insight-title">Central HR thinks in hospital groups, not in people.</h3>
+              <h4 class="cs-insight-title">Central HR thinks in hospital groups, not in people.</h4>
               <p>The first admin views listed individual reviews and progress bars. Central HR found them unreadable: their question is “which hospital group is behind?”. Names only matter when a site needs help.</p>
             </div>
             <figure class="cs-figure">
@@ -249,20 +310,34 @@
               <figcaption>Central HR lands on figures and a comparison by hospital group, with no named list. Demo data.</figcaption>
             </figure>
           </div>
+          </div>
         </div>
       </section>
 
-      <!-- Design 1/3 -->
-      <section class="cs-design">
-        <div class="cs-design-head">
-          <p class="cs-label">Part 1</p>
-          <h3 class="cs-design-title">One app, an interface shaped by role</h3>
-          <div>
-          <p>Thirteen profiles share one app, but most people only ever need one or two journeys. <strong>Tabs appear only when they are relevant</strong>: a doctor sees their own review; the day they receive a delegation or a management mandate, their medical lead space appears. No greyed-out tabs they can’t open.</p>
-          <p>HR variants follow the same logic. Local HR without approval rights gets the same screens as HR with approval, minus the approval tab, so one design serves both and the differences are documented in one place.</p>
-          </div>
+      <!-- Step 2 -->
+      <section class="cs-section cs-stepblock" id="step-2">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 02</p>
+          <h3 class="cs-step-name">Shape the app by role</h3>
         </div>
-        <figure class="cs-figure cs-chart">
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>Thirteen profiles share one app, but most people only ever need one or two journeys. <strong>Tabs appear only when they are relevant</strong>: a doctor sees their own review; the day they receive a delegation or a management mandate, their medical lead space appears. No greyed-out tabs they can’t open.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Show a tab only when the role calls for it.</p>
+                <p>One design then serves every variant: local HR without approval rights gets the same screens as HR with approval, minus the approval tab, and the differences are documented in one place.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I designed the journeys. Working sessions with HR and medical affairs settled wording, rights and required fields, screen by screen.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<figure class="cs-figure cs-chart">
           <svg viewBox="0 0 1200 560" role="img" aria-labelledby="aphp-roles-title" xmlns="http://www.w3.org/2000/svg">
           <title id="aphp-roles-title">The 13 profiles grouped in three families. Review circuit: employee, line manager, second-level manager, doctor, medical lead. HR: local HR with approval rights, local HR without approval rights, medical affairs, central HR, training lead. Steering and administration: senior management, ambassador, central administrator. On the right, an example of a doctor’s interface: the doctor space is always there, and the medical lead space only appears after a delegation or a mandate.</title>
           <rect width="1200" height="560" fill="#fff"/>
@@ -293,7 +368,7 @@
           <text x="820" y="504" font-size="17" fill="#5F566E">the role calls for it</text>
           </svg>
         </figure>
-        <figure class="cs-figure">
+<figure class="cs-figure">
           <p class="cs-status">Mockups</p>
           <div class="cs-steps">
             <img src="images/aphp/role-hr.webp" alt="Local HR home: shortcut cards for reports to approve, staff without a manager, blocked reports and revisions in progress, then progress by hospital" loading="lazy">
@@ -302,41 +377,72 @@
           </div>
           <figcaption>The same app for local HR, a doctor and a head of department: each lands on what they have to do. People who hold several roles switch between them at the top right.</figcaption>
         </figure>
-      </section>
-
-      <!-- Design 2/3 -->
-      <section class="cs-design">
-        <div class="cs-design-head">
-          <p class="cs-label">Part 2</p>
-          <h3 class="cs-design-title">Making the end of the circuit understandable</h3>
-          <div>
-          <p>Testing showed the hard part was not filling in the review but closing it. I reworked the last steps so each one says what it does and what happens next. <strong>The signature offers three choices upfront</strong>, right under the “I sign” button: agree, agree with reservations, or disagree, each with room for a comment. Hidden options meant people risked not signing at all.</p>
-          <p>Visibility is stated once and plainly: the person’s preparation stays private until the day of the meeting, then both sides can see it. And a “Circuit of my review” panel lays out every step: who acts, by when, and what it means.</p>
           </div>
         </div>
-        <figure class="cs-figure">
+      </section>
+
+      <!-- Step 3 -->
+      <section class="cs-section cs-stepblock" id="step-3">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 03</p>
+          <h3 class="cs-step-name">Clarify the end of the circuit</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>Testing showed the hard part was not filling in the review but closing it. I reworked the last steps so each one says what it does and what happens next.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Put the three signature choices upfront.</p>
+                <p>Agree, agree with reservations, or disagree sit right under the “I sign” button. Hidden options meant people risked not signing at all.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I redesigned the steps, and the business owners validated the wording.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<div class="cs-visual-head"><h4 class="cs-visual-title">Visibility, stated once</h4><p>Visibility is stated once and plainly: the person’s preparation stays private until the day of the meeting, then both sides can see it. And a “Circuit of my review” panel lays out every step: who acts, by when, and what it means.</p></div>
+<figure class="cs-figure">
           <p class="cs-status">Mockup</p>
           <img src="images/aphp/signature.webp" alt="A doctor's signature screen: three choices shown side by side, agree, agree with reservations and disagree, an optional comment, a note explaining that signing opens no appeal, and the I sign button" loading="lazy">
           <figcaption>The three choices sit above the button, and a note says what signing does and doesn’t commit you to.</figcaption>
         </figure>
-        <figure class="cs-figure">
+<figure class="cs-figure">
           <p class="cs-status">Mockup</p>
           <img src="images/aphp/circuit.webp" alt="The Circuit of my review panel: five steps, scheduling, preparation and meeting, report writing and signature, my signature, finalised, each with who acts, the deadline and what to know" loading="lazy">
           <figcaption>“Circuit of my review”: every step says who acts, by when, and what it means, so the end of the circuit is no longer a mystery.</figcaption>
         </figure>
-      </section>
-
-      <!-- Design 3/3 -->
-      <section class="cs-design">
-        <div class="cs-design-head">
-          <p class="cs-label">Part 3</p>
-          <h3 class="cs-design-title">A handover developers can build from</h3>
-          <div>
-          <p>Claude Design doesn’t leave specs on mockups the way Figma does. So I made the specs part of the canvas: <strong>every screen carries cards on its left</strong> with the business rules and checks for developers, the spec it comes from, what is still to be confirmed, and which roles don’t have it.</p>
-          <p>Before leaving, I ran three audits: mockups against specs, a final audit of what could still block, and the AP-HP design system. The final audit found 63 gaps: 39 were fixed in the mockups, 7 in part, and the rest were handed over with an owner and a reference, alongside 20 open topics ranked by criticality.</p>
           </div>
         </div>
-        <figure class="cs-figure cs-chart">
+      </section>
+
+      <!-- Step 4 -->
+      <section class="cs-section cs-stepblock" id="step-4">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 04</p>
+          <h3 class="cs-step-name">Hand over</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>Claude Design doesn’t leave specs on mockups the way Figma does. So I made the specs part of the canvas: <strong>every screen carries cards on its left</strong> with the business rules and checks for developers, the spec it comes from, what is still to be confirmed, and which roles don’t have it.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Make the specs part of the canvas, then audit before leaving.</p>
+                <p>Before leaving, I ran three audits: mockups against specs, a final audit of what could still block, and the AP-HP design system. The final audit found 63 gaps: 39 were fixed in the mockups, 7 in part, and the rest were handed over with an owner and a reference, alongside 20 open topics ranked by criticality.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I wrote the handover and ran the audits. The IT department's developers pick it up from there.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<figure class="cs-figure cs-chart">
           <svg viewBox="0 0 1200 520" role="img" aria-labelledby="aphp-cards-title" xmlns="http://www.w3.org/2000/svg">
           <title id="aphp-cards-title">How a screen is laid out on the canvas for developers. On the left of each screen, four cards: For devs, with business rules and checks; Sources, with the spec the screen comes from; To confirm, with open questions; Absent, listing roles that don’t have this screen. Each screen is titled with its user story number.</title>
           <rect width="1200" height="520" fill="#fff"/>
@@ -366,27 +472,71 @@
           </svg>
           <figcaption>Each screen is titled with its user story and comes with its own rules, sources and open questions.</figcaption>
         </figure>
-      </section>
-
-      <!-- Reflections -->
-      <section class="cs-section">
-        <h2 class="cs-label">Reflections</h2>
-        <div class="cs-reflections">
-          <div class="cs-reflection">
-            <h3 class="cs-reflection-title">Test the meaning, not just the screen.</h3>
-            <p>Usability scores were high while the end of the circuit was misunderstood. I now write test scripts that ask what a step commits you to, not only whether people can complete it.</p>
-          </div>
-          <div class="cs-reflection">
-            <h3 class="cs-reflection-title">AI-only design: great at context, weak at components.</h3>
-            <p>Claude spotted when a wording change rippled through a journey, but didn’t treat a component edited in one place as the same elsewhere. The design system, shared as a skill, also got lost across four licence changes. My target practice is a mix of Claude and Figma, with the design system as the guardrail.</p>
-          </div>
-          <div class="cs-reflection">
-            <h3 class="cs-reflection-title">Plan the handover from day one.</h3>
-            <p>Spec cards, audits and a ranked list of open topics turned 432 screens into something a developer can pick up alone. Next time I’d also build a skill that captures insights from each conversation, so the AI learns the project as it goes.</p>
           </div>
         </div>
       </section>
 
+      <!-- Chapter 04 -->
+      <header class="cs-chapter" id="results">
+        <p class="cs-chapter-num">04</p>
+        <h2 class="cs-chapter-title">What changed</h2>
+        <p class="cs-chapter-lead">432 screens for 13 profiles, ready for development.</p>
+      </header>
+
+      <!-- Before / after -->
+      <section class="cs-section">
+        <h3 class="cs-label">Before → after</h3>
+        <div>
+          <p class="cs-lead">The app is ready for development; its impact will show once it's live.</p>
+          <ul class="cs-delta">
+            <li class="cs-delta-row">
+              <p class="cs-delta-metric">Screens ready for development</p>
+              <p class="cs-delta-before"><span>Before</span>0</p>
+              <span class="cs-delta-arrow" aria-hidden="true">→</span>
+              <p class="cs-delta-after"><span>After</span>432, audited</p>
+              <p class="cs-delta-status">Delivered</p>
+            </li>
+            <li class="cs-delta-row cs-delta-row--projected">
+              <p class="cs-delta-metric">Reviews with errors</p>
+              <p class="cs-delta-before"><span>Before</span>70%</p>
+              <span class="cs-delta-arrow" aria-hidden="true">→</span>
+              <p class="cs-delta-after"><span>Target</span>20%, once live in 2027</p>
+              <p class="cs-delta-status">Not measured yet</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+<section class="cs-impact">
+        <h3 class="cs-card-label">Impact</h3>
+        <div class="cs-impact-grid cs-impact-grid--2">
+          <div class="cs-stat">
+            <p class="cs-stat-value">40</p>
+            <p class="cs-stat-text">user testing sessions in two hospitals, over four days</p>
+          </div>
+          <div class="cs-stat">
+            <p class="cs-stat-value">8 / 9</p>
+            <p class="cs-stat-text">testers gave the top score to “lets me do what I need to do”</p>
+          </div>
+        </div>
+      </section>
+<section class="cs-section">
+        <h3 class="cs-label">Reflections</h3>
+        <div class="cs-reflections">
+          <div class="cs-reflection">
+            <h4 class="cs-reflection-title">Test the meaning, not just the screen.</h4>
+            <p>Usability scores were high while the end of the circuit was misunderstood. I now write test scripts that ask what a step commits you to, not only whether people can complete it.</p>
+          </div>
+          <div class="cs-reflection">
+            <h4 class="cs-reflection-title">AI-only design: great at context, weak at components.</h4>
+            <p>Claude spotted when a wording change rippled through a journey, but didn’t treat a component edited in one place as the same elsewhere. The design system, shared as a skill, also got lost across four licence changes. My target practice is a mix of Claude and Figma, with the design system as the guardrail.</p>
+          </div>
+          <div class="cs-reflection">
+            <h4 class="cs-reflection-title">Plan the handover from day one.</h4>
+            <p>Spec cards, audits and a ranked list of open topics turned 432 screens into something a developer can pick up alone. Next time I’d also build a skill that captures insights from each conversation, so the AI learns the project as it goes.</p>
+          </div>
+        </div>
+      </section>
       <!-- Bottom navigation -->
       <nav class="cs-next" aria-label="Case study navigation">
         <a href="index.html#work" class="cs-next-link"><span aria-hidden="true">←</span> All work</a>
