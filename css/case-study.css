@@ -9,6 +9,8 @@
   --cs-line: rgba(45, 33, 64, 0.14);
   --cs-surface: #F7F5F8;
   --cs-rail: 200px;
+  /* Corner radius for images, cards and panels in case studies */
+  --cs-radius: 8px;
 }
 
 /* ---- Hero (full-width coloured banner, colours set per page) ---- */
@@ -47,8 +49,11 @@
   margin-bottom: calc(var(--cs-overlap) * -1);
 }
 
+/* Square bottom edge, shadow on the top and sides only (clipped at the bottom) */
 .cs-hero .cs-figure > * {
-  box-shadow: 0 30px 60px -30px rgba(45, 33, 64, 0.3);
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 0 40px -10px rgba(45, 33, 64, 0.25);
+  clip-path: inset(-60px -60px 0 -60px);
 }
 
 .cs-back {
@@ -86,6 +91,17 @@
   margin-bottom: 1.75rem;
 }
 
+/* Outcome line under the title: echoes the homepage card's promise */
+.cs-subtitle {
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  text-wrap: pretty;
+  max-width: 48ch;
+  margin-top: -0.5rem;
+  margin-bottom: 1.75rem;
+}
+
 .cs-meta {
   display: flex;
   flex-wrap: wrap;
@@ -112,21 +128,41 @@
   opacity: 0.6;
 }
 
-.cs-meta-status::after {
-  content: '';
-  order: -1;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #4A9B5F;
-}
-
 /* ---- Figures & image placeholders ---- */
 .cs-figure img,
 .cs-figure video {
   display: block;
   width: 100%;
-  border-radius: 20px;
+  border-radius: var(--cs-radius);
+}
+
+.cs-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.cs-steps img:first-child {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+  .cs-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cs-figure + .cs-figure {
+  margin-top: 2.5rem;
+}
+
+.cs-status {
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cs-soft);
 }
 
 .cs-figure figcaption {
@@ -148,7 +184,7 @@
   color: var(--cs-soft);
   background: #F6ECEA;
   border: 1.5px dashed rgba(196, 115, 110, 0.55);
-  border-radius: 20px;
+  border-radius: var(--cs-radius);
 }
 
 .cs-placeholder--4x3 {
@@ -199,7 +235,7 @@
 
 .cs-card {
   background: var(--cs-surface);
-  border-radius: 20px;
+  border-radius: var(--cs-radius);
   padding: 2rem;
 }
 
@@ -264,9 +300,12 @@
   margin-top: 1.5rem;
 }
 
+.cs-impact-grid--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .cs-stat {
-  border-top: 2px solid var(--ink);
-  padding-top: 1.25rem;
+  padding-top: 0.5rem;
 }
 
 .cs-stat-value {
@@ -382,7 +421,7 @@
 
 .cs-method {
   background: var(--cs-surface);
-  border-radius: var(--radius-lg);
+  border-radius: var(--cs-radius);
   padding: 1.5rem;
 }
 
@@ -502,7 +541,7 @@
 
 .cs-reflection {
   background: var(--cs-surface);
-  border-radius: var(--radius-lg);
+  border-radius: var(--cs-radius);
   padding: 1.75rem;
 }
 
@@ -601,6 +640,13 @@
   margin-top: 0;
 }
 
+.cs-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--cs-radius);
+}
+
 .cs-chart img {
   background: #fff;
   padding: 1.25rem;
@@ -618,7 +664,7 @@
 .cs-wireframe img {
   display: block;
   width: 100%;
-  border-radius: var(--radius-lg);
+  border-radius: var(--cs-radius);
   margin-bottom: 1rem;
 }
 
@@ -631,5 +677,469 @@
   .cs-wireframes {
     grid-template-columns: 1fr;
     max-width: 420px;
+  }
+}
+
+/* ============================================
+   STAR STRUCTURE
+   Chapters (situation, mission, actions, results),
+   process timeline and floating chapter guide.
+   ============================================ */
+
+/* ---- Chapter openers ---- */
+.cs-chapter {
+  padding: 6rem 0 1rem;
+  scroll-margin-top: 5rem;
+}
+
+.cs-chapter-num {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--accent-dark);
+  margin-bottom: 0.75rem;
+}
+
+.cs-chapter-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+}
+
+.cs-chapter-lead {
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  color: var(--cs-text);
+  max-width: 48ch;
+  text-wrap: pretty;
+}
+
+/* The first section of a chapter sits right under its opener */
+.cs-chapter + .cs-section,
+.cs-chapter + .cs-impact {
+  border-top: none;
+}
+
+.cs-chapter + .cs-impact {
+  padding-top: 3rem;
+}
+
+/* ---- Process overview (frise) ---- */
+.cs-frise {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(var(--steps, 4), 1fr);
+  margin: 2.5rem 0 1rem;
+}
+
+.cs-frise li {
+  position: relative;
+  padding-top: 1.75rem;
+}
+
+/* The line that links the steps */
+.cs-frise li::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--cs-line);
+}
+
+/* One dot per step */
+.cs-frise li::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px #fff;
+}
+
+.cs-frise a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding-right: 1rem;
+}
+
+.cs-frise-num {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+.cs-frise-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+  transition: color 0.25s var(--ease-out);
+}
+
+.cs-frise a:hover .cs-frise-name {
+  color: var(--accent-dark);
+}
+
+.cs-frise-time {
+  font-size: 0.85rem;
+  color: var(--cs-soft);
+}
+
+/* ---- Process steps: one section per step, with its own visuals ---- */
+.cs-stepblock {
+  scroll-margin-top: 5rem;
+}
+
+.cs-step-rail {
+  position: sticky;
+  top: 6.5rem;
+  align-self: start;
+}
+
+.cs-step-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 2.5rem;
+}
+
+.cs-step-visuals {
+  margin-top: 3.5rem;
+}
+
+.cs-step-visuals > .cs-figure:first-child {
+  margin-top: 0;
+}
+
+.cs-step-visuals .cs-insight + .cs-insight {
+  margin-top: 3rem;
+}
+
+/* A titled block inside a step (several visuals in one step) */
+.cs-visual-head {
+  max-width: 680px;
+  margin: 3.5rem 0 1.5rem;
+}
+
+.cs-step-visuals > .cs-visual-head:first-child {
+  margin-top: 0;
+}
+
+.cs-visual-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.6rem;
+}
+
+.cs-visual-head p {
+  color: var(--cs-text);
+  line-height: 1.65;
+}
+
+.cs-visual-head p + p {
+  margin-top: 0.75rem;
+}
+
+.cs-step-visuals > .cs-wireframes:first-child {
+  margin-top: 0;
+}
+
+.cs-step-visuals > .cs-step-label + .cs-list {
+  margin-top: 0.75rem;
+}
+
+.cs-step-sublabel {
+  margin-top: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.cs-step-num {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--accent-dark);
+  margin-bottom: 0.4rem;
+}
+
+.cs-step-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.3rem;
+}
+
+.cs-step-time {
+  font-size: 0.85rem;
+  color: var(--cs-soft);
+}
+
+.cs-step-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.4rem;
+}
+
+.cs-step-main > p,
+.cs-step-who p:not(.cs-step-label) {
+  color: var(--cs-text);
+  line-height: 1.6;
+}
+
+.cs-decision {
+  margin-top: 1.25rem;
+  padding: 1.25rem 1.4rem;
+  background: var(--cs-surface);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--cs-radius) var(--cs-radius) 0;
+}
+
+.cs-decision-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.4rem;
+}
+
+.cs-decision p:last-child {
+  color: var(--cs-text);
+  line-height: 1.6;
+}
+
+.cs-step-who {
+  font-size: 0.95rem;
+}
+
+/* ---- Floating chapter guide ---- */
+.cs-chapters {
+  position: fixed;
+  left: 50%;
+  bottom: 1.25rem;
+  z-index: 90;
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.35rem;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--cs-line);
+  border-radius: 999px;
+  box-shadow: 0 8px 30px -12px rgba(45, 33, 64, 0.35);
+  transform: translate(-50%, 150%);
+  opacity: 0;
+  transition: transform 0.4s var(--ease-out), opacity 0.4s var(--ease-out);
+}
+
+.cs-chapters.is-visible {
+  transform: translate(-50%, 0);
+  opacity: 1;
+}
+
+.cs-chapters a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--cs-soft);
+  transition: background 0.25s var(--ease-out), color 0.25s var(--ease-out);
+}
+
+.cs-chapters a span {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+.cs-chapters a:hover {
+  color: var(--ink);
+}
+
+.cs-chapters a.is-current {
+  background: var(--ink);
+  color: #fff;
+}
+
+.cs-chapters a.is-current span {
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .cs-step-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .cs-step-rail {
+    position: static;
+  }
+
+  .cs-frise {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cs-chapter {
+    padding-top: 4rem;
+  }
+
+  /* Only the numbers fit on a phone; the current chapter keeps its name */
+  .cs-chapters a:not(.is-current) {
+    font-size: 0;
+    gap: 0;
+  }
+
+  .cs-chapters a:not(.is-current) span {
+    font-size: 0.75rem;
+  }
+}
+
+/* ---- Starting point (end of Context) ---- */
+.cs-baseline {
+  margin-top: 2.5rem;
+  padding: 1.75rem 2rem;
+  background: var(--cs-surface);
+  border-radius: var(--cs-radius);
+}
+
+.cs-baseline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem 2rem;
+  margin-top: 0.75rem;
+}
+
+.cs-baseline-value {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.6rem;
+}
+
+.cs-baseline-stat p:last-child {
+  color: var(--cs-text);
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* ---- Before -> after (start of results) ---- */
+.cs-delta {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.cs-delta-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto minmax(0, 1.2fr) 8.5rem;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--cs-line);
+}
+
+.cs-delta-row:last-child {
+  border-bottom: 1px solid var(--cs-line);
+}
+
+.cs-delta-metric {
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cs-delta-before,
+.cs-delta-after {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.cs-delta-before > span:first-child,
+.cs-delta-after > span:first-child {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.3rem;
+}
+
+.cs-delta-before {
+  color: var(--cs-soft);
+}
+
+.cs-delta-after {
+  color: var(--accent-dark);
+}
+
+.cs-delta-arrow {
+  font-size: 1.4rem;
+  color: var(--ink-faint);
+}
+
+.cs-delta-status {
+  justify-self: end;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* Not shipped or not measured yet: dashed, never mistaken for a result */
+.cs-delta-row--projected .cs-delta-after {
+  color: var(--cs-soft);
+}
+
+.cs-delta-row--projected .cs-delta-status {
+  background: transparent;
+  color: var(--cs-soft);
+  border: 1px dashed var(--cs-soft);
+}
+
+@media (max-width: 768px) {
+  .cs-delta-row {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 0.75rem 1rem;
+  }
+
+  .cs-delta-metric,
+  .cs-delta-status {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .cs-baseline {
+    padding: 1.5rem;
   }
 }

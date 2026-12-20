@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Hidden case study: not linked from the homepage, not indexed. Share the URL directly. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Case study — Designing the annual review app for Paris public hospitals: 432 screens for 13 profiles, tested in 40 field sessions, in 6 weeks.">
+  <title>AP-HP – Lorry Packo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/case-study.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-blur header-blur--no-veil" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Lorry Packo</a>
+
+      <nav class="nav nav--always">
+        <a href="index.html#work" class="nav-link">Work</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+
+      <!-- Hero -->
+      <header class="cs-hero" style="--cs-hero: #E9F1F7; --cs-glow-1: #A9CBE8; --cs-glow-2: #CDE6DA;">
+      <div class="container cs-hero-inner">
+        <a href="index.html#work" class="cs-back"><span aria-hidden="true">←</span> All work</a>
+        <p class="cs-eyebrow">AP-HP · Annual reviews</p>
+        <h1 class="cs-title">Taking annual reviews off paper for Paris hospitals, from nurses to heads of department</h1>
+        <ul class="cs-meta">
+          <li>Product Design · Field research</li>
+          <li>Freelance mission</li>
+          <li>Nov–Dec 2026</li>
+        </ul>
+
+        <figure class="cs-figure">
+          <img src="images/aphp/hero.webp" alt="Home screen of a line manager in the review app: upcoming deadlines, such as inviting two staff members before 1 June, and the list of their team's reviews with the next action for each">
+        </figure>
+      </div>
+      </header>
+
+      <div class="container">
+
+        <!-- Summary -->
+        <section class="cs-summary" aria-label="Summary">
+          <div class="cs-summary-col">
+            <div class="cs-card">
+              <h2 class="cs-card-label">Overview</h2>
+              <p class="cs-overview">I took over the design of the app that digitises annual reviews at AP-HP, tested it in hospitals from the first week, and handed developers a complete, audited set of mockups and prototypes.</p>
+            </div>
+            <div class="cs-card">
+              <h2 class="cs-card-label">Details</h2>
+              <dl class="cs-details">
+                <div>
+                  <dt>Product</dt>
+                  <dd>Internal web app for annual reviews at AP-HP, the Paris public hospital group, for non-medical staff and doctors</dd>
+                </div>
+                <div>
+                  <dt>Role</dt>
+                  <dd>Product Designer, freelance, sole designer on the mission</dd>
+                </div>
+                <div>
+                  <dt>Team</dt>
+                  <dd>HR and medical affairs business owners, the IT department's designers and developers</dd>
+                </div>
+                <div>
+                  <dt>Scope</dt>
+                  <dd>User testing · UX · UI · Prototypes · Developer handover, 6 weeks half-time, designed entirely in Claude</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="cs-summary-col">
+            <div class="cs-card cs-psr">
+              <h2 class="cs-card-label">The situation</h2>
+              <p class="cs-psr-title">Specs, a first draft, and a deadline</p>
+              <p>The project had detailed business specs and a first AI-generated draft, but no complete screens. Development was due to start early 2027.</p>
+            </div>
+            <div class="cs-card cs-psr">
+              <h2 class="cs-card-label">My mission</h2>
+              <p class="cs-psr-title">Screens developers can build from</p>
+              <p>As the only designer on the mission, cover every role in the specs, test with real staff before development, and leave a handover that works without me.</p>
+            </div>
+            <div class="cs-card cs-psr">
+              <h2 class="cs-card-label">What I did</h2>
+              <p class="cs-psr-title">Journeys by role, tested on the ground</p>
+              <p>One app whose interface adapts to each role, tested with real staff in hospitals from week one, with wording reworked for doctors and every screen annotated for developers.</p>
+            </div>
+            <div class="cs-card cs-psr">
+              <h2 class="cs-card-label">What changed</h2>
+              <p class="cs-psr-title">Ready for development</p>
+              <p>432 screens and clickable prototypes for 13 profiles, validated by the business teams and handed over with audits and open questions. The app is not in production yet.</p>
+            </div>
+          </div>
+        </section>
+
+      <!-- Chapter navigation: a floating guide while presenting -->
+      <nav class="cs-chapters" aria-label="Case study chapters">
+        <a href="#situation"><span>01</span> The situation</a>
+        <a href="#mission"><span>02</span> My mission</a>
+        <a href="#actions"><span>03</span> What I did</a>
+        <a href="#results"><span>04</span> What changed</a>
+      </nav>
+
+      <!-- Chapter 01 -->
+      <header class="cs-chapter" id="situation">
+        <p class="cs-chapter-num">01</p>
+        <h2 class="cs-chapter-title">The situation</h2>
+        <p class="cs-chapter-lead">Every year, each AP-HP employee has a review with their manager. Until now, much of it happened on paper.</p>
+      </header>
+
+<section class="cs-section">
+        <h3 class="cs-label">Context</h3>
+        <div>
+          <p class="cs-lead">Every year, each AP-HP employee has a review with their manager. Until now, much of it happened on paper.</p>
+          <div class="cs-body">
+            <p>The digital review was first planned for non-medical staff (nurses, care assistants, administrative staff), then extended to doctors. Each population follows its own circuit: preparation, meeting, report, HR approval, signatures, and sometimes a request for revision.</p>
+            <p>Around that circuit sit many other roles: second-level managers, local HR with or without approval rights, medical affairs, central HR, training leads, senior management. Each sees different data and has different rights.</p>
+            <p>The review template itself was set by the institution and validated in working groups. My job was not to change the content, only the tool.</p>
+          </div>
+          <div class="cs-baseline">
+            <p class="cs-step-label">Starting point</p>
+            <div class="cs-baseline-grid">
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">13</p><p>profiles to cover, each with its own data and rights</p></div>
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">0</p><p>complete screens: specs and a first AI draft only</p></div>
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">70%</p><p>of annual reviews contained errors</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Problem -->
+      <section class="cs-section">
+        <h3 class="cs-label">Problem</h3>
+        <div>
+          <p class="cs-lead">Specs, a first draft, and a deadline.</p>
+          <div class="cs-body">
+            <p>The project had detailed business specs and a first AI-generated draft, but no complete screens. Development was due to start early 2027, and the one in-house designer had little time to give.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 02 -->
+      <header class="cs-chapter" id="mission">
+        <p class="cs-chapter-num">02</p>
+        <h2 class="cs-chapter-title">My mission</h2>
+        <p class="cs-chapter-lead">In 6 weeks half-time, give developers screens they can build from, checked with the people who will use them.</p>
+      </header>
+
+<section class="cs-section">
+        <h3 class="cs-label">Goals</h3>
+        <div>
+          <p class="cs-lead">Give developers screens they can build from, checked with the people who will use them.</p>
+          <ol class="cs-list">
+            <li>Cover every role and every case in the specs, including the edge cases.</li>
+            <li>Test with real staff, doctors and HR before development starts.</li>
+            <li>Leave a handover that works without me: rules, sources and open questions on each screen.</li>
+          </ol>
+        </div>
+      </section>
+      <!-- Role -->
+      <section class="cs-section">
+        <h3 class="cs-label">My role</h3>
+        <div>
+          <p class="cs-lead">Freelance Product Designer, the only designer on the mission.</p>
+          <div class="cs-body">
+            <p>I took over the design for 6 weeks half-time, working with the HR and medical affairs business owners, and the IT department's designers and developers.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Constraints -->
+      <section class="cs-section">
+        <h3 class="cs-label">Constraints</h3>
+        <div>
+          <p class="cs-lead">Three constraints framed the work.</p>
+          <ol class="cs-list">
+            <li>The review template was set by the institution: my job was to change the tool, not the content.</li>
+            <li>The IT department chose to work only in Claude Design, without Figma. All 432 screens and the prototypes were built there.</li>
+            <li>Development was due to start early 2027, so the handover had to work without me.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Chapter 03 -->
+      <header class="cs-chapter" id="actions">
+        <p class="cs-chapter-num">03</p>
+        <h2 class="cs-chapter-title">What I did</h2>
+        <p class="cs-chapter-lead">Design, test and fix in short loops, with the business teams in every loop.</p>
+      </header>
+
+      <!-- Process -->
+      <section class="cs-section">
+        <h3 class="cs-label">Process</h3>
+        <div>
+          <p class="cs-lead">Four steps, each with the decision that shaped it.</p>
+          <ol class="cs-frise" style="--steps: 4;" aria-label="Process overview">
+            <li><a href="#step-1"><span class="cs-frise-num">01</span><span class="cs-frise-name">Test on the ground</span></a></li>
+            <li><a href="#step-2"><span class="cs-frise-num">02</span><span class="cs-frise-name">Shape the app by role</span></a></li>
+            <li><a href="#step-3"><span class="cs-frise-num">03</span><span class="cs-frise-name">Clarify the end of the circuit</span></a></li>
+            <li><a href="#step-4"><span class="cs-frise-num">04</span><span class="cs-frise-name">Hand over</span></a></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Step 1 -->
+      <section class="cs-section cs-stepblock" id="step-1">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 01</p>
+          <h3 class="cs-step-name">Test on the ground</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>40 sessions in two hospitals over four days: staff, managers and doctors on a clickable prototype, thinking aloud, with printed observation sheets and anonymous tester codes.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Test what each step commits you to, not only whether people can complete it.</p>
+                <p>Usability scores were high, while the end of the circuit was misunderstood. The problem was the meaning of the steps, not the screens.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I ran the sessions. The business owners helped recruit testers in the two hospitals.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<div class="cs-insight">
+            <div class="cs-insight-text">
+              <p class="cs-insight-num">Insight 01</p>
+              <h4 class="cs-insight-title">The screens worked. The meaning of the steps didn’t.</h4>
+              <p>Testers found the tool easy to use. But at the end of the circuit, most didn’t understand what HR approval was, and read “sign” as “agree”. The problem wasn’t the interface, it was what each step commits you to.</p>
+            </div>
+            <figure class="cs-figure cs-chart">
+              <svg viewBox="0 0 800 600" role="img" aria-labelledby="aphp-meaning-title" xmlns="http://www.w3.org/2000/svg">
+              <title id="aphp-meaning-title">Bar chart from the third and fourth testing days. 8 out of 9 testers gave the top score to “lets me do what I need to do”. But 5 out of 6 staff didn’t understand the HR approval step, and 4 out of 5 read “sign” as “I agree”.</title>
+              <rect width="800" height="600" fill="#fff"/>
+              <text x="24" y="70" font-size="26" font-weight="600" fill="#2D2140">Field testing, days 3 and 4</text>
+              <text x="24" y="160" font-size="23" fill="#2D2140">Top score for “lets me do what I need to do”</text>
+              <rect x="24" y="178" width="752" height="64" rx="10" fill="#F4F3F6"/>
+              <rect x="24" y="178" width="668" height="64" rx="10" fill="#1B2F8F"/>
+              <text x="660" y="222" text-anchor="end" font-size="30" font-weight="700" fill="#fff">8 / 9</text>
+              <text x="24" y="305" font-size="23" fill="#2D2140">Didn’t understand the HR approval step</text>
+              <rect x="24" y="323" width="752" height="64" rx="10" fill="#F4F3F6"/>
+              <rect x="24" y="323" width="627" height="64" rx="10" fill="#C2562F"/>
+              <text x="620" y="367" text-anchor="end" font-size="30" font-weight="700" fill="#fff">5 / 6</text>
+              <text x="24" y="450" font-size="23" fill="#2D2140">Read “sign” as “I agree”</text>
+              <rect x="24" y="468" width="752" height="64" rx="10" fill="#F4F3F6"/>
+              <rect x="24" y="468" width="602" height="64" rx="10" fill="#C2562F"/>
+              <text x="595" y="512" text-anchor="end" font-size="30" font-weight="700" fill="#fff">4 / 5</text>
+              </svg>
+            </figure>
+          </div>
+<div class="cs-insight">
+            <div class="cs-insight-text">
+              <p class="cs-insight-num">Insight 02</p>
+              <h4 class="cs-insight-title">For doctors, words carry institutional weight.</h4>
+              <p>A review tool built for nursing staff speaks the language of HR. With doctors, words like “evaluation” or “summons” set people on edge before they even click. We changed the vocabulary of the whole medical side.</p>
+            </div>
+            <figure class="cs-figure cs-chart">
+              <svg viewBox="0 0 800 600" role="img" aria-labelledby="aphp-words-title" xmlns="http://www.w3.org/2000/svg">
+              <title id="aphp-words-title">Before and after wording on the doctors’ side, originally in French: “evaluator” became “lead”, “status” became “step”, “urgent” became “to do”, “number of doctors you evaluate” became “number of doctors you support”, and “evaluation” and “summons” were avoided.</title>
+              <rect width="800" height="600" fill="#fff"/>
+              <text x="24" y="70" font-size="15" font-weight="600" letter-spacing="1.5" fill="#5F566E">BEFORE</text>
+              <text x="440" y="70" font-size="15" font-weight="600" letter-spacing="1.5" fill="#1B2F8F">AFTER, FOR DOCTORS</text>
+              <g font-size="24">
+                <rect x="24" y="96" width="752" height="84" rx="10" fill="#F4F3F6"/>
+                <text x="48" y="134" fill="#5F566E" font-style="italic">Évaluateur</text><text x="48" y="162" font-size="17" fill="#9A93A6">evaluator</text>
+                <text x="392" y="146" fill="#9A93A6">→</text>
+                <text x="440" y="134" font-weight="700" fill="#1B2F8F" font-style="italic">Responsable</text><text x="440" y="162" font-size="17" fill="#5F566E">lead</text>
+                <rect x="24" y="196" width="752" height="84" rx="10" fill="#F4F3F6"/>
+                <text x="48" y="234" fill="#5F566E" font-style="italic">Statut</text><text x="48" y="262" font-size="17" fill="#9A93A6">status</text>
+                <text x="392" y="246" fill="#9A93A6">→</text>
+                <text x="440" y="234" font-weight="700" fill="#1B2F8F" font-style="italic">Étape</text><text x="440" y="262" font-size="17" fill="#5F566E">step</text>
+                <rect x="24" y="296" width="752" height="84" rx="10" fill="#F4F3F6"/>
+                <text x="48" y="334" fill="#5F566E" font-style="italic">Urgence</text><text x="48" y="362" font-size="17" fill="#9A93A6">urgent</text>
+                <text x="392" y="346" fill="#9A93A6">→</text>
+                <text x="440" y="334" font-weight="700" fill="#1B2F8F" font-style="italic">À faire</text><text x="440" y="362" font-size="17" fill="#5F566E">to do</text>
+                <rect x="24" y="396" width="752" height="84" rx="10" fill="#F4F3F6"/>
+                <text x="48" y="434" fill="#5F566E" font-style="italic">Praticiens à évaluer</text><text x="48" y="462" font-size="17" fill="#9A93A6">doctors to evaluate</text>
+                <text x="392" y="446" fill="#9A93A6">→</text>
+                <text x="440" y="434" font-weight="700" fill="#1B2F8F" font-style="italic">à accompagner</text><text x="440" y="462" font-size="17" fill="#5F566E">doctors to support</text>
+              </g>
+              <text x="24" y="550" font-size="20" fill="#5F566E">Also avoided on the medical side: <tspan font-weight="700" fill="#2D2140">“évaluation”, “convocation”</tspan></text>
+              </svg>
+            </figure>
+          </div>
+<div class="cs-insight">
+            <div class="cs-insight-text">
+              <p class="cs-insight-num">Insight 03</p>
+              <h4 class="cs-insight-title">Central HR thinks in hospital groups, not in people.</h4>
+              <p>The first admin views listed individual reviews and progress bars. Central HR found them unreadable: their question is “which hospital group is behind?”. Names only matter when a site needs help.</p>
+            </div>
+            <figure class="cs-figure">
+              <img src="images/aphp/central-stats.webp" alt="Central HR statistics screen: key figures for the campaign, a bar chart of reviews by step, and a table comparing progress by hospital group and hospital" loading="lazy">
+              <figcaption>Central HR lands on figures and a comparison by hospital group, with no named list. Demo data.</figcaption>
+            </figure>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 2 -->
+      <section class="cs-section cs-stepblock" id="step-2">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 02</p>
+          <h3 class="cs-step-name">Shape the app by role</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>Thirteen profiles share one app, but most people only ever need one or two journeys. <strong>Tabs appear only when they are relevant</strong>: a doctor sees their own review; the day they receive a delegation or a management mandate, their medical lead space appears. No greyed-out tabs they can’t open.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Show a tab only when the role calls for it.</p>
+                <p>One design then serves every variant: local HR without approval rights gets the same screens as HR with approval, minus the approval tab, and the differences are documented in one place.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I designed the journeys. Working sessions with HR and medical affairs settled wording, rights and required fields, screen by screen.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<figure class="cs-figure cs-chart">
+          <svg viewBox="0 0 1200 560" role="img" aria-labelledby="aphp-roles-title" xmlns="http://www.w3.org/2000/svg">
+          <title id="aphp-roles-title">The 13 profiles grouped in three families. Review circuit: employee, line manager, second-level manager, doctor, medical lead. HR: local HR with approval rights, local HR without approval rights, medical affairs, central HR, training lead. Steering and administration: senior management, ambassador, central administrator. On the right, an example of a doctor’s interface: the doctor space is always there, and the medical lead space only appears after a delegation or a mandate.</title>
+          <rect width="1200" height="560" fill="#fff"/>
+          <text x="40" y="58" font-size="15" font-weight="600" letter-spacing="1.5" fill="#5F566E">13 PROFILES, 3 FAMILIES</text>
+          <g font-size="18" fill="#2D2140">
+            <rect x="40" y="84" width="220" height="420" rx="12" fill="#EEF3FC"/>
+            <text x="60" y="120" font-weight="700" fill="#1B2F8F">Review circuit</text>
+            <text x="60" y="170">Employee</text><text x="60" y="210">Line manager</text><text x="60" y="250">Second-level manager</text><text x="60" y="290">Doctor</text><text x="60" y="330">Medical lead</text>
+            <rect x="280" y="84" width="220" height="420" rx="12" fill="#EAF4EF"/>
+            <text x="300" y="120" font-weight="700" fill="#1F6B4A">HR</text>
+            <text x="300" y="170">Local HR, approver</text><text x="300" y="210">Local HR</text><text x="300" y="250">Medical affairs</text><text x="300" y="290">Central HR</text><text x="300" y="330">Training lead</text>
+            <rect x="520" y="84" width="220" height="420" rx="12" fill="#F4F3F6"/>
+            <text x="540" y="120" font-weight="700" fill="#2D2140">Steering &amp; admin</text>
+            <text x="540" y="170">Senior management</text><text x="540" y="210">Ambassador</text><text x="540" y="250">Central admin</text>
+          </g>
+          <line x1="780" y1="60" x2="780" y2="520" stroke="#C9C5D0" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <text x="820" y="58" font-size="15" font-weight="600" letter-spacing="1.5" fill="#1B2F8F">A DOCTOR’S SPACES</text>
+          <text x="820" y="122" font-size="17" fill="#5F566E">Without a mandate</text>
+          <rect x="820" y="140" width="160" height="52" rx="10" fill="#1B2F8F"/>
+          <text x="900" y="173" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">Doctor</text>
+          <text x="820" y="282" font-size="17" fill="#5F566E">After a delegation or a mandate</text>
+          <rect x="820" y="300" width="160" height="52" rx="10" fill="#1B2F8F"/>
+          <text x="900" y="333" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">Doctor</text>
+          <rect x="992" y="300" width="160" height="52" rx="10" fill="#fff" stroke="#1B2F8F" stroke-width="2"/>
+          <text x="1072" y="333" text-anchor="middle" font-size="18" font-weight="600" fill="#1B2F8F">Medical lead</text>
+          <text x="1072" y="384" text-anchor="middle" font-size="15" fill="#1B2F8F">appears, never greyed out</text>
+          <text x="820" y="480" font-size="17" fill="#5F566E"><tspan font-weight="700" fill="#2D2140">One journey by default,</tspan> more only when</text>
+          <text x="820" y="504" font-size="17" fill="#5F566E">the role calls for it</text>
+          </svg>
+        </figure>
+<figure class="cs-figure">
+          <p class="cs-status">Mockups</p>
+          <div class="cs-steps">
+            <img src="images/aphp/role-hr.webp" alt="Local HR home: shortcut cards for reports to approve, staff without a manager, blocked reports and revisions in progress, then progress by hospital" loading="lazy">
+            <img src="images/aphp/role-doctor.webp" alt="A doctor's home: only their own review, with tabs My reviews, My lead and My resources" loading="lazy">
+            <img src="images/aphp/role-medical-lead.webp" alt="A head of department's home: a to-do banner, key figures and the team's reviews, with a My team tab" loading="lazy">
+          </div>
+          <figcaption>The same app for local HR, a doctor and a head of department: each lands on what they have to do. People who hold several roles switch between them at the top right.</figcaption>
+        </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 3 -->
+      <section class="cs-section cs-stepblock" id="step-3">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 03</p>
+          <h3 class="cs-step-name">Clarify the end of the circuit</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>Testing showed the hard part was not filling in the review but closing it. I reworked the last steps so each one says what it does and what happens next.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Put the three signature choices upfront.</p>
+                <p>Agree, agree with reservations, or disagree sit right under the “I sign” button. Hidden options meant people risked not signing at all.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I redesigned the steps, and the business owners validated the wording.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<div class="cs-visual-head"><h4 class="cs-visual-title">Visibility, stated once</h4><p>Visibility is stated once and plainly: the person’s preparation stays private until the day of the meeting, then both sides can see it. And a “Circuit of my review” panel lays out every step: who acts, by when, and what it means.</p></div>
+<figure class="cs-figure">
+          <p class="cs-status">Mockup</p>
+          <img src="images/aphp/signature.webp" alt="A doctor's signature screen: three choices shown side by side, agree, agree with reservations and disagree, an optional comment, a note explaining that signing opens no appeal, and the I sign button" loading="lazy">
+          <figcaption>The three choices sit above the button, and a note says what signing does and doesn’t commit you to.</figcaption>
+        </figure>
+<figure class="cs-figure">
+          <p class="cs-status">Mockup</p>
+          <img src="images/aphp/circuit.webp" alt="The Circuit of my review panel: five steps, scheduling, preparation and meeting, report writing and signature, my signature, finalised, each with who acts, the deadline and what to know" loading="lazy">
+          <figcaption>“Circuit of my review”: every step says who acts, by when, and what it means, so the end of the circuit is no longer a mystery.</figcaption>
+        </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 4 -->
+      <section class="cs-section cs-stepblock" id="step-4">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 04</p>
+          <h3 class="cs-step-name">Hand over</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>Claude Design doesn’t leave specs on mockups the way Figma does. So I made the specs part of the canvas: <strong>every screen carries cards on its left</strong> with the business rules and checks for developers, the spec it comes from, what is still to be confirmed, and which roles don’t have it.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Make the specs part of the canvas, then audit before leaving.</p>
+                <p>Before leaving, I ran three audits: mockups against specs, a final audit of what could still block, and the AP-HP design system. The final audit found 63 gaps: 39 were fixed in the mockups, 7 in part, and the rest were handed over with an owner and a reference, alongside 20 open topics ranked by criticality.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I wrote the handover and ran the audits. The IT department's developers pick it up from there.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<figure class="cs-figure cs-chart">
+          <svg viewBox="0 0 1200 520" role="img" aria-labelledby="aphp-cards-title" xmlns="http://www.w3.org/2000/svg">
+          <title id="aphp-cards-title">How a screen is laid out on the canvas for developers. On the left of each screen, four cards: For devs, with business rules and checks; Sources, with the spec the screen comes from; To confirm, with open questions; Absent, listing roles that don’t have this screen. Each screen is titled with its user story number.</title>
+          <rect width="1200" height="520" fill="#fff"/>
+          <g font-size="17">
+            <rect x="60" y="60" width="300" height="90" rx="10" fill="#1B2F8F"/>
+            <text x="84" y="96" font-weight="700" fill="#fff" letter-spacing="1">FOR DEVS</text>
+            <text x="84" y="126" fill="#fff" opacity=".85">business rules and checks</text>
+            <rect x="60" y="166" width="300" height="90" rx="10" fill="#EEF3FC"/>
+            <text x="84" y="202" font-weight="700" fill="#1B2F8F" letter-spacing="1">SOURCES</text>
+            <text x="84" y="232" fill="#5F566E">the spec behind the screen</text>
+            <rect x="60" y="272" width="300" height="90" rx="10" fill="#FBEFE9"/>
+            <text x="84" y="308" font-weight="700" fill="#C2562F" letter-spacing="1">TO CONFIRM</text>
+            <text x="84" y="338" fill="#5F566E">open questions</text>
+            <rect x="60" y="378" width="300" height="90" rx="10" fill="#F4F3F6"/>
+            <text x="84" y="414" font-weight="700" fill="#2D2140" letter-spacing="1">ABSENT</text>
+            <text x="84" y="444" fill="#5F566E">roles without this screen</text>
+          </g>
+          <path d="M370 264 L410 264" stroke="#9A93A6" stroke-width="1.8"/>
+          <rect x="420" y="60" width="720" height="408" rx="14" fill="#fff" stroke="#C9C5D0" stroke-width="1.5"/>
+          <text x="448" y="100" font-size="17" font-weight="600" fill="#5F566E">US-14 · Employee record</text>
+          <rect x="448" y="124" width="664" height="44" rx="8" fill="#F4F3F6"/>
+          <rect x="448" y="188" width="320" height="120" rx="8" fill="#EEF3FC"/>
+          <rect x="792" y="188" width="320" height="120" rx="8" fill="#EEF3FC"/>
+          <rect x="448" y="328" width="664" height="28" rx="6" fill="#F4F3F6"/>
+          <rect x="448" y="366" width="520" height="28" rx="6" fill="#F4F3F6"/>
+          <rect x="948" y="412" width="164" height="40" rx="8" fill="#1B2F8F"/>
+          </svg>
+          <figcaption>Each screen is titled with its user story and comes with its own rules, sources and open questions.</figcaption>
+        </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 04 -->
+      <header class="cs-chapter" id="results">
+        <p class="cs-chapter-num">04</p>
+        <h2 class="cs-chapter-title">What changed</h2>
+        <p class="cs-chapter-lead">432 screens for 13 profiles, ready for development.</p>
+      </header>
+
+      <!-- Before / after -->
+      <section class="cs-section">
+        <h3 class="cs-label">Before → after</h3>
+        <div>
+          <p class="cs-lead">The app is ready for development; its impact will show once it's live.</p>
+          <ul class="cs-delta">
+            <li class="cs-delta-row">
+              <p class="cs-delta-metric">Screens ready for development</p>
+              <p class="cs-delta-before"><span>Before</span>0</p>
+              <span class="cs-delta-arrow" aria-hidden="true">→</span>
+              <p class="cs-delta-after"><span>After</span>432, audited</p>
+              <p class="cs-delta-status">Delivered</p>
+            </li>
+            <li class="cs-delta-row cs-delta-row--projected">
+              <p class="cs-delta-metric">Reviews with errors</p>
+              <p class="cs-delta-before"><span>Before</span>70%</p>
+              <span class="cs-delta-arrow" aria-hidden="true">→</span>
+              <p class="cs-delta-after"><span>Target</span>20%, once live in 2027</p>
+              <p class="cs-delta-status">Not measured yet</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+<section class="cs-impact">
+        <h3 class="cs-card-label">Impact</h3>
+        <div class="cs-impact-grid cs-impact-grid--2">
+          <div class="cs-stat">
+            <p class="cs-stat-value">40</p>
+            <p class="cs-stat-text">user testing sessions in two hospitals, over four days</p>
+          </div>
+          <div class="cs-stat">
+            <p class="cs-stat-value">8 / 9</p>
+            <p class="cs-stat-text">testers gave the top score to “lets me do what I need to do”</p>
+          </div>
+        </div>
+      </section>
+<section class="cs-section">
+        <h3 class="cs-label">Reflections</h3>
+        <div class="cs-reflections">
+          <div class="cs-reflection">
+            <h4 class="cs-reflection-title">Test the meaning, not just the screen.</h4>
+            <p>Usability scores were high while the end of the circuit was misunderstood. I now write test scripts that ask what a step commits you to, not only whether people can complete it.</p>
+          </div>
+          <div class="cs-reflection">
+            <h4 class="cs-reflection-title">AI-only design: great at context, weak at components.</h4>
+            <p>Claude spotted when a wording change rippled through a journey, but didn’t treat a component edited in one place as the same elsewhere. The design system, shared as a skill, also got lost across four licence changes. My target practice is a mix of Claude and Figma, with the design system as the guardrail.</p>
+          </div>
+          <div class="cs-reflection">
+            <h4 class="cs-reflection-title">Plan the handover from day one.</h4>
+            <p>Spec cards, audits and a ranked list of open topics turned 432 screens into something a developer can pick up alone. Next time I’d also build a skill that captures insights from each conversation, so the AI learns the project as it goes.</p>
+          </div>
+        </div>
+      </section>
+      <!-- Bottom navigation -->
+      <nav class="cs-next" aria-label="Case study navigation">
+        <a href="index.html#work" class="cs-next-link"><span aria-hidden="true">←</span> All work</a>
+      </nav>
+
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-name">Lorry Packo</span>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/lorrypacko/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2.64334 11.0341H0.310005V3.54076H2.64334V11.0341ZM1.41334 2.60409H1.39667C1.218 2.61742 1.0385 2.59366 0.869449 2.53432C0.700393 2.47498 0.545429 2.38134 0.414282 2.25927C0.283134 2.1372 0.178635 1.98934 0.107344 1.82497C0.036053 1.66059 -0.000491084 1.48326 4.98345e-06 1.30409C4.98345e-06 0.564092 0.563338 0.00409261 1.43 0.00409261C1.60953 -0.0101492 1.79005 0.0128711 1.96025 0.0717087C2.13046 0.130546 2.28666 0.223931 2.41906 0.346001C2.55146 0.468071 2.6572 0.616192 2.72963 0.781066C2.80207 0.94594 2.83965 1.12401 2.84 1.30409C2.84 2.03076 2.29 2.60409 1.41334 2.60409ZM12 11.0341H9.33333V7.15742C9.33333 6.15742 8.92 5.45076 8 5.45076C7.71925 5.45073 7.44565 5.53934 7.2182 5.70393C6.99076 5.86853 6.82107 6.10073 6.73334 6.36742C6.67759 6.56563 6.65839 6.77234 6.67667 6.97742V11.0341H4.07C4.07 11.0341 4.10334 4.16742 4.07 3.54409H6.69667V4.73076C6.85334 4.21742 7.69667 3.48409 9.03 3.48409C10.6967 3.48409 12 4.56076 12 6.88076V11.0341Z" fill="currentColor"/></svg>
+        </a>
+        <a href="https://dribbble.com/lorrypacko" target="_blank" rel="noopener" aria-label="Dribbble" class="social-link">
+          <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M14.8346 5.98972C14.6384 5.03052 14.2562 4.11902 13.7097 3.30668C13.4398 2.90924 13.1329 2.53818 12.7931 2.19847C11.7584 1.15809 10.4395 0.446454 9.00188 0.152858C7.54679 -0.145512 6.03587 -0.00505094 4.66072 0.556432C3.28557 1.11792 2.10813 2.07513 1.27773 3.30668C1.00753 3.70819 0.777295 4.13517 0.590301 4.58154C0.200717 5.50447 0 6.4961 0 7.49789C0 8.49967 0.200717 9.49131 0.590301 10.4142C0.778622 10.8608 1.01026 11.2878 1.28189 11.6891C1.96766 12.7066 2.89263 13.5403 3.97566 14.117C5.05869 14.6938 6.26669 14.996 7.49371 14.9971C9.48135 14.9964 11.3874 14.2067 12.7931 12.8015C13.1328 12.4617 13.4397 12.0906 13.7097 11.6933C14.2674 10.8653 14.6541 9.93433 14.8473 8.95493C15.0405 7.97553 15.0361 6.96742 14.8346 5.98972ZM13.893 7.4354C12.4262 7.14088 10.9231 7.07065 9.43517 7.22708L9.29768 6.89796C9.16436 6.58549 9.02271 6.27302 8.88106 5.96889C11.4058 4.93567 12.4348 3.46916 12.4432 3.43583C13.3702 4.56365 13.882 5.97551 13.893 7.4354ZM11.7224 2.69008C11.7224 2.71508 10.7934 4.10243 8.38945 5.01066C7.679 3.70758 6.87999 2.45478 5.99804 1.26107C6.99767 1.01765 8.04131 1.01932 9.04015 1.26595C10.039 1.51258 10.9635 1.99686 11.7349 2.67758L11.7224 2.69008ZM4.76484 1.69436C5.62731 2.8878 6.42021 4.13 7.13959 5.41478C5.21442 5.91592 3.23371 6.17208 1.2444 6.1772C1.44756 5.21138 1.87094 4.3055 2.48157 3.53012C3.09219 2.75473 3.87357 2.13078 4.76484 1.70686V1.69436ZM1.09441 7.49789C1.09441 7.43123 1.09441 7.36457 1.09441 7.29791C3.31657 7.30592 5.52864 6.99873 7.66453 6.38551C7.84784 6.74381 8.02282 7.11043 8.1853 7.47289L7.93117 7.54788C4.48154 8.66443 2.73173 11.7724 2.73173 11.7724C1.67624 10.599 1.09292 9.07616 1.09441 7.49789ZM7.49371 13.9014C6.00458 13.904 4.56153 13.3851 3.41499 12.4348L3.56081 12.5473C3.56081 12.5473 4.78568 9.86846 8.58109 8.54777H8.62276C9.23233 10.1157 9.6913 11.7382 9.99344 13.3931C9.20299 13.7293 8.3527 13.9022 7.49371 13.9014ZM11.0683 12.8098C10.7832 11.2493 10.3651 9.71613 9.81846 8.22698C11.1519 8.02845 12.5127 8.12372 13.8055 8.50611C13.6685 9.37272 13.3548 10.2019 12.8839 10.9422C12.413 11.6826 11.7951 12.3182 11.0683 12.8098Z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -32,19 +32,8 @@
     <div class="container header-inner">
       <a href="index.html" class="logo">Lorry Packo</a>
 
-      <nav class="nav">
+      <nav class="nav nav--always">
         <a href="index.html#work" class="nav-link">Work</a>
-      </nav>
-
-      <div class="header-actions">
-        <a href="mailto:lorry.packo@gmail.com" class="nav-cta">Contact</a>
-        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-
-      <nav class="mobile-nav" id="mobile-nav">
-        <a href="index.html#work" class="mobile-nav-link">Work</a>
       </nav>
     </div>
   </header>
@@ -58,11 +47,11 @@
         <a href="index.html#work" class="cs-back"><span aria-hidden="true">←</span> All work</a>
         <p class="cs-eyebrow">OpenClassrooms · Companion</p>
         <h1 class="cs-title">Why learners weren't talking to their AI companion</h1>
+        <p class="cs-subtitle">67% of learners opened Companion, but only 27% started a conversation. My research showed why, and convinced OpenClassrooms to keep investing in it instead of shelving it.</p>
         <ul class="cs-meta">
           <li>AI Product Design</li>
           <li>Mixed-method Research</li>
           <li>2024</li>
-          <li class="cs-meta-status">Shipped</li>
         </ul>
 
         <figure class="cs-figure">
@@ -105,45 +94,45 @@
 
           <div class="cs-summary-col">
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Problem</h2>
+              <h2 class="cs-card-label">The situation</h2>
               <p class="cs-psr-title">Seen by everyone, used by few</p>
               <p>Nearly every learner saw Companion, and two thirds clicked on it. But only about one in four ever sent a message, and weekly usage kept falling.</p>
             </div>
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Solution</h2>
+              <h2 class="cs-card-label">My mission</h2>
+              <p class="cs-psr-title">Find out why</p>
+              <p>As the squad's designer, I led the investigation: separate the easy explanations from the hard ones, and give the squad evidence it could act on.</p>
+            </div>
+            <div class="cs-card cs-psr">
+              <h2 class="cs-card-label">What I did</h2>
               <p class="cs-psr-title">Reframing the problem</p>
               <p>Through analytics, session recordings and a survey of 173 learners, I showed the issue wasn't visibility or usability, but value: learners didn't see why they should use Companion rather than ChatGPT.</p>
             </div>
             <div class="cs-card cs-psr">
-              <h2 class="cs-card-label">Result</h2>
+              <h2 class="cs-card-label">What changed</h2>
               <p class="cs-psr-title">Doubling down on context</p>
-              <p>The research convinced OpenClassrooms to keep investing in Companion instead of shelving it. The findings set the direction for what Companion should become: lean into what ChatGPT can't offer, an assistant that knows the project, OpenClassrooms' grading expectations, and can read the learner's own deliverables.</p>
+              <p>The research convinced OpenClassrooms to keep investing in Companion instead of shelving it, and set the direction for what it should become.</p>
             </div>
           </div>
         </section>
 
-      <!-- Impact -->
-      <section class="cs-impact">
-        <h2 class="cs-card-label">Impact</h2>
-        <div class="cs-impact-grid">
-          <div class="cs-stat">
-            <p class="cs-stat-value">67% <span aria-hidden="true">→</span> 27%</p>
-            <p class="cs-stat-text">of learners clicked on Companion, but only 27% started a conversation</p>
-          </div>
-          <div class="cs-stat">
-            <p class="cs-stat-value">58%</p>
-            <p class="cs-stat-text">of uninterested learners saw no added value compared to other AI tools</p>
-          </div>
-          <div class="cs-stat">
-            <p class="cs-stat-value">173</p>
-            <p class="cs-stat-text">learners surveyed, alongside Amplitude, Tableau and Hotjar data</p>
-          </div>
-        </div>
-      </section>
+      <!-- Chapter navigation: a floating guide while presenting -->
+      <nav class="cs-chapters" aria-label="Case study chapters">
+        <a href="#situation"><span>01</span> The situation</a>
+        <a href="#mission"><span>02</span> My mission</a>
+        <a href="#actions"><span>03</span> What I did</a>
+        <a href="#results"><span>04</span> What changed</a>
+      </nav>
 
-      <!-- Context -->
-      <section class="cs-section">
-        <h2 class="cs-label">Context</h2>
+      <!-- Chapter 01 -->
+      <header class="cs-chapter" id="situation">
+        <p class="cs-chapter-num">01</p>
+        <h2 class="cs-chapter-title">The situation</h2>
+        <p class="cs-chapter-lead">OpenClassrooms launched an AI assistant on every project. A week later, usage was already falling.</p>
+      </header>
+
+<section class="cs-section">
+        <h3 class="cs-label">Context</h3>
         <div>
           <p class="cs-lead">Companion was designed to know each project's brief and expectations, something a general-purpose chatbot can't offer.</p>
           <div class="cs-body">
@@ -154,12 +143,36 @@
             <video src="images/companion/chat-motion.mp4" poster="images/companion/chat-motion-poster.jpg" autoplay muted loop playsinline aria-label="Animation of Companion on a project page: the learner clicks the floating button, the chat panel opens with a greeting, and the learner asks a first question and gets an answer"></video>
             <figcaption>Companion at launch: a floating button on every project page opens a chat panel that knows the project.</figcaption>
           </figure>
+          <div class="cs-baseline">
+            <p class="cs-step-label">Starting point</p>
+            <div class="cs-baseline-grid">
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">67%</p><p>of learners who opened a project page clicked on Companion</p></div>
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">27%</p><p>started a conversation</p></div>
+            <div class="cs-baseline-stat"><p class="cs-baseline-value">1 in 2</p><p>stopped using it by their third week</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Problem -->
+      <section class="cs-section">
+        <h3 class="cs-label">Problem</h3>
+        <div>
+          <p class="cs-lead">Seen by everyone, used by few.</p>
+          <div class="cs-body">
+            <p>Nearly every learner saw Companion, and two thirds clicked on it. But only about one in four ever sent a message, and weekly usage kept falling.</p>
+          </div>
         </div>
       </section>
 
-      <!-- Goals -->
-      <section class="cs-section">
-        <h2 class="cs-label">Goals</h2>
+      <!-- Chapter 02 -->
+      <header class="cs-chapter" id="mission">
+        <p class="cs-chapter-num">02</p>
+        <h2 class="cs-chapter-title">My mission</h2>
+        <p class="cs-chapter-lead">Find out why learners weren't using Companion, and turn it into a direction the squad could act on.</p>
+      </header>
+
+<section class="cs-section">
+        <h3 class="cs-label">Goals</h3>
         <div>
           <p class="cs-lead">Understand why learners weren't using Companion.</p>
           <ol class="cs-list">
@@ -168,101 +181,202 @@
           </ol>
         </div>
       </section>
-
-      <!-- Process -->
+      <!-- Role -->
       <section class="cs-section">
-        <h2 class="cs-label">Process</h2>
+        <h3 class="cs-label">My role</h3>
         <div>
-          <p class="cs-lead">I combined four sources over the first five weeks after launch.</p>
-          <div class="cs-methods">
-            <div class="cs-method">
-              <p class="cs-method-name">Amplitude &amp; Tableau</p>
-              <p>Tracked the funnel from project page to first message, and weekly retention.</p>
-            </div>
-            <div class="cs-method">
-              <p class="cs-method-name">Hotjar recordings</p>
-              <p>Checked for access and usability problems.</p>
-            </div>
-            <div class="cs-method">
-              <p class="cs-method-name">Survey, 173 answers</p>
-              <p>A survey I designed on usage, satisfaction, reasons for not using it, and comparison with other AI tools.</p>
-            </div>
+          <p class="cs-lead">Senior Product Designer, the only designer in the Learning squad.</p>
+          <div class="cs-body">
+            <p>I led the investigation from the first funnel to the recommendations, working with a PM, a PO, two front-end and two back-end developers.</p>
           </div>
-          <p class="cs-note">I also flagged the limits of the data, since the launch fell during the summer holidays.</p>
         </div>
       </section>
 
-      <!-- Key insights -->
+      <!-- Constraints -->
       <section class="cs-section">
-        <h2 class="cs-label">Key insights</h2>
+        <h3 class="cs-label">Constraints</h3>
         <div>
-          <div class="cs-insight">
+          <p class="cs-lead">The data came with a caveat.</p>
+          <div class="cs-body">
+            <p>Companion launched on July 8, 2024, during the summer holidays. I flagged the limits of the data from the start, so the squad read the numbers with that in mind.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 03 -->
+      <header class="cs-chapter" id="actions">
+        <p class="cs-chapter-num">03</p>
+        <h2 class="cs-chapter-title">What I did</h2>
+        <p class="cs-chapter-lead">Four steps, from the first funnel to the directions I sketched.</p>
+      </header>
+
+      <!-- Process -->
+      <section class="cs-section">
+        <h3 class="cs-label">Process</h3>
+        <div>
+          <p class="cs-lead">I combined four sources over the first five weeks after launch.</p>
+          <ol class="cs-frise" style="--steps: 4;" aria-label="Process overview">
+            <li><a href="#step-1"><span class="cs-frise-num">01</span><span class="cs-frise-name">Measure the drop</span></a></li>
+            <li><a href="#step-2"><span class="cs-frise-num">02</span><span class="cs-frise-name">Ask learners</span></a></li>
+            <li><a href="#step-3"><span class="cs-frise-num">03</span><span class="cs-frise-name">Recommend</span></a></li>
+            <li><a href="#step-4"><span class="cs-frise-num">04</span><span class="cs-frise-name">Sketch directions</span></a></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Step 1 -->
+      <section class="cs-section cs-stepblock" id="step-1">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 01</p>
+          <h3 class="cs-step-name">Measure the drop</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>I tracked the funnel from project page to first message and weekly retention in Amplitude and Tableau, and checked Hotjar recordings for access and usability problems.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Rule out the easy explanations first.</p>
+                <p>67% of learners clicked on Companion and most rated it easy to use. The drop happened later, between opening it and asking a first question.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I ran the analysis on my own.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<div class="cs-insight">
             <div class="cs-insight-text">
               <p class="cs-insight-num">Insight 01</p>
-              <h3 class="cs-insight-title">It wasn't a visibility or usability problem.</h3>
+              <h4 class="cs-insight-title">It wasn't a visibility or usability problem.</h4>
               <p>67% of learners who opened a project page clicked on Companion, and most rated it easy to use. The real drop happened between opening it and asking a first question: only 27% started a conversation.</p>
             </div>
             <figure class="cs-figure cs-chart">
               <img src="images/companion/insight-funnel.webp" alt="Bar chart: all learners who opened a project page, 67% clicked on Companion, 26% started a conversation" loading="lazy">
             </figure>
           </div>
-
-          <div class="cs-insight">
+<div class="cs-insight">
             <div class="cs-insight-text">
               <p class="cs-insight-num">Insight 02</p>
-              <h3 class="cs-insight-title">Companion was competing with ChatGPT, and losing on trust.</h3>
-              <p>90% of learners already knew another AI tool. Learners did understand Companion's one edge (21 of them named its knowledge of the project), but many still found ChatGPT more reliable.</p>
-            </div>
-            <figure class="cs-figure cs-chart">
-              <img src="images/companion/insight-no-value.webp" alt="Pie chart of learners not interested in Companion: 58.3% see no added value compared with other tools, 25% prefer to find answers themselves, 8.3% prefer asking their mentor, 8.3% don't need it" loading="lazy">
-            </figure>
-          </div>
-
-          <div class="cs-insight">
-            <div class="cs-insight-text">
-              <p class="cs-insight-num">Insight 03</p>
-              <h3 class="cs-insight-title">It never became part of the learning routine.</h3>
+              <h4 class="cs-insight-title">It never became part of the learning routine.</h4>
               <p>Learners saw Companion around 36 times on average but used it on only 5% of those occasions. More than half stopped by their third week.</p>
             </div>
             <figure class="cs-figure cs-chart">
               <img src="images/companion/insight-retention.webp" alt="Weekly retention chart: 66% of learners click on Companion in week 0, 39% in week 2, 32% in week 3, down to 8% in week 6" loading="lazy">
             </figure>
           </div>
+          </div>
+        </div>
+      </section>
 
-          <div class="cs-insight">
+      <!-- Step 2 -->
+      <section class="cs-section cs-stepblock" id="step-2">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 02</p>
+          <h3 class="cs-step-name">Ask learners</h3>
+        </div>
+        <div>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>I designed a survey on usage, satisfaction, reasons for not using Companion, and how it compared with other AI tools. 173 learners answered.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Compare Companion with ChatGPT, not with nothing.</p>
+                <p>90% of learners already knew another AI tool. The real question was whether Companion did better than the tool they already had.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I designed the survey and synthesised the answers.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<div class="cs-insight">
+            <div class="cs-insight-text">
+              <p class="cs-insight-num">Insight 03</p>
+              <h4 class="cs-insight-title">Companion was competing with ChatGPT, and losing on trust.</h4>
+              <p>90% of learners already knew another AI tool. Learners did understand Companion's one edge (21 of them named its knowledge of the project), but many still found ChatGPT more reliable.</p>
+            </div>
+            <figure class="cs-figure cs-chart">
+              <img src="images/companion/insight-no-value.webp" alt="Pie chart of learners not interested in Companion: 58.3% see no added value compared with other tools, 25% prefer to find answers themselves, 8.3% prefer asking their mentor, 8.3% don't need it" loading="lazy">
+            </figure>
+          </div>
+<div class="cs-insight">
             <div class="cs-insight-text">
               <p class="cs-insight-num">Insight 04</p>
-              <h3 class="cs-insight-title">Showing works better than telling.</h3>
+              <h4 class="cs-insight-title">Showing works better than telling.</h4>
               <p>Learners who attended a webinar demonstrating Companion were more likely to try it and to keep using it. A strong value proposition wasn't enough on its own; learners needed concrete use cases.</p>
             </div>
             <figure class="cs-figure cs-chart">
               <img src="images/companion/insight-webinar.webp" alt="Bar chart comparing webinar attendees with other learners: none of the attendees never used Companion, and half of them use it from time to time versus a third of the others" loading="lazy">
             </figure>
           </div>
+          </div>
         </div>
       </section>
 
-      <!-- Recommendations -->
-      <section class="cs-section">
-        <h2 class="cs-label">Recommendations</h2>
+      <!-- Step 3 -->
+      <section class="cs-section cs-stepblock" id="step-3">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 03</p>
+          <h3 class="cs-step-name">Recommend</h3>
+        </div>
         <div>
-          <p class="cs-lead">From these insights, I proposed five directions.</p>
-          <ol class="cs-list">
-            <li>Show concrete use cases in the chat and dashboard.</li>
-            <li>Fix bugs and give Companion richer project context.</li>
-            <li>Re-introduce it at each new project rather than only the first.</li>
-            <li>Measure answer accuracy.</li>
-            <li>Make Companion proactive on the problems learners most often face in a given project.</li>
-          </ol>
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>I turned the insights into five recommendations for the squad.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Keep investing, and lean into context.</p>
+                <p>The only durable edge over ChatGPT is what a general tool can't access: the project, OpenClassrooms' grading expectations, and the learner's own deliverables.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I presented the findings to the CEO and the C-team. The CEO decided to keep investing.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<p class="cs-step-label">The five recommendations</p>
+<ol class="cs-list">
+<li>Show concrete use cases in the chat and dashboard.</li>
+<li>Fix bugs and give Companion richer project context.</li>
+<li>Re-introduce it at each new project rather than only the first.</li>
+<li>Measure answer accuracy.</li>
+<li>Make Companion proactive on the problems learners most often face in a given project.</li>
+</ol>
+          </div>
         </div>
       </section>
 
-      <!-- Where it could go next -->
-      <section class="cs-section">
-        <h2 class="cs-label">Where it could go next</h2>
+      <!-- Step 4 -->
+      <section class="cs-section cs-stepblock" id="step-4">
+        <div class="cs-step-rail">
+          <p class="cs-step-num">Step 04</p>
+          <h3 class="cs-step-name">Sketch directions</h3>
+        </div>
         <div>
-          <p class="cs-lead">Three directions I sketched from the recommendations, each answering one insight.</p>
-          <div class="cs-wireframes">
+          <div class="cs-step-grid">
+            <div class="cs-step-main">
+              <p class="cs-step-label">What I did</p>
+              <p>I sketched three low-fidelity directions from the recommendations, each answering one insight.</p>
+              <div class="cs-decision">
+                <p class="cs-step-label">Key decision</p>
+                <p class="cs-decision-title">Start from a moment learners already struggle with.</p>
+                <p>Companion launched as an open chat that could answer anything, which left learners to work out what it was for.</p>
+              </div>
+            </div>
+            <div class="cs-step-who">
+              <p class="cs-step-label">Who did what</p>
+              <p>I sketched them. They are explorations, not shipped designs.</p>
+            </div>
+          </div>
+          <div class="cs-step-visuals">
+<div class="cs-wireframes">
             <figure class="cs-wireframe">
               <img src="images/companion/wireframe-prompts.svg" alt="Wireframe of the Companion chat with a greeting and three suggested questions: what the project expects, planning the week, checking a deliverable" loading="lazy">
               <figcaption>
@@ -285,38 +399,78 @@
               </figcaption>
             </figure>
           </div>
-          <p class="cs-note">These are low-fidelity explorations, not shipped designs.</p>
+          </div>
         </div>
       </section>
 
-      <!-- Reflections -->
+      <!-- Chapter 04 -->
+      <header class="cs-chapter" id="results">
+        <p class="cs-chapter-num">04</p>
+        <h2 class="cs-chapter-title">What changed</h2>
+        <p class="cs-chapter-lead">Companion was kept, with a clearer reason to exist.</p>
+      </header>
+
+      <!-- Before / after -->
       <section class="cs-section">
-        <h2 class="cs-label">Reflections</h2>
+        <h3 class="cs-label">Before → after</h3>
+        <div>
+          <p class="cs-lead">The product was kept, and the research named the number to move.</p>
+          <ul class="cs-delta">
+            <li class="cs-delta-row">
+              <p class="cs-delta-metric">Companion's future</p>
+              <p class="cs-delta-before"><span>Before</span>At risk of being shelved</p>
+              <span class="cs-delta-arrow" aria-hidden="true">→</span>
+              <p class="cs-delta-after"><span>After</span>Kept, refocused on project context</p>
+              <p class="cs-delta-status">Decided</p>
+            </li>
+            <li class="cs-delta-row cs-delta-row--projected">
+              <p class="cs-delta-metric">Learners who start a conversation</p>
+              <p class="cs-delta-before"><span>Before</span>27%</p>
+              <span class="cs-delta-arrow" aria-hidden="true">→</span>
+              <p class="cs-delta-after"><span>Target</span>80%</p>
+              <p class="cs-delta-status">Not measured yet</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+<section class="cs-impact">
+        <h3 class="cs-card-label">Impact</h3>
+        <div class="cs-impact-grid cs-impact-grid--2">
+          <div class="cs-stat">
+            <p class="cs-stat-value">58%</p>
+            <p class="cs-stat-text">of uninterested learners saw no added value compared to other AI tools</p>
+          </div>
+          <div class="cs-stat">
+            <p class="cs-stat-value">173</p>
+            <p class="cs-stat-text">learners surveyed, alongside Amplitude, Tableau and Hotjar data</p>
+          </div>
+        </div>
+      </section>
+<section class="cs-section">
+        <h3 class="cs-label">Reflections</h3>
         <div class="cs-reflections">
           <div class="cs-reflection">
-            <h3 class="cs-reflection-title">Awareness isn't adoption.</h3>
+            <h4 class="cs-reflection-title">Awareness isn't adoption.</h4>
             <p>A feature everyone sees can still fail; the real question is the first meaningful interaction.</p>
           </div>
           <div class="cs-reflection">
-            <h3 class="cs-reflection-title">An AI feature competes with the best AI the user already has.</h3>
+            <h4 class="cs-reflection-title">An AI feature competes with the best AI the user already has.</h4>
             <p>The bar isn't "useful", it's "more useful than ChatGPT", and the only durable edge is context the general tool can't access.</p>
           </div>
           <div class="cs-reflection">
-            <h3 class="cs-reflection-title">Start from the need, not the capability.</h3>
+            <h4 class="cs-reflection-title">Start from the need, not the capability.</h4>
             <p>Companion launched as an open chat that could answer anything, which left learners to work out what it was for. The strongest directions start from a moment they already struggle with, like checking a deliverable before submitting it.</p>
           </div>
         </div>
       </section>
-
-      <!-- What I'd do next -->
-      <section class="cs-section">
-        <h2 class="cs-label">What I'd do next</h2>
+<section class="cs-section">
+        <h3 class="cs-label">What I'd do next</h3>
         <div class="cs-body">
           <p>I'd put these three directions in front of learners before building anything, starting with deliverable review since it's the clearest edge over ChatGPT. I'd pilot it on one path and track a single number: how many learners who open Companion go on to send a first message, the drop the research pinned down.</p>
           <p>In parallel, I'd set up a way to rate answer accuracy, so trust can be measured rather than guessed from surveys.</p>
         </div>
       </section>
-
       <!-- Bottom navigation -->
       <nav class="cs-next" aria-label="Case study navigation">
         <a href="index.html#work" class="cs-next-link"><span aria-hidden="true">←</span> All work</a>

@@ -79,6 +79,34 @@ document.addEventListener('DOMContentLoaded', () => {
     sections.forEach(section => spyObserver.observe(section));
   }
 
+  // ---- Case study chapter guide (STAR) ----
+  const chapterNav = document.querySelector('.cs-chapters');
+  const chapters = Array.from(document.querySelectorAll('.cs-chapter'));
+
+  if (chapterNav && chapters.length) {
+    const chapterLinks = chapterNav.querySelectorAll('a');
+    const end = document.querySelector('.cs-next');
+
+    const updateChapters = () => {
+      const middle = window.innerHeight * 0.5;
+      let current = -1;
+      chapters.forEach((chapter, i) => {
+        if (chapter.getBoundingClientRect().top < middle) current = i;
+      });
+      const pastEnd = end && end.getBoundingClientRect().top < window.innerHeight * 0.9;
+      chapterNav.classList.toggle('is-visible', current >= 0 && !pastEnd);
+      chapterLinks.forEach((link, i) => {
+        link.classList.toggle('is-current', i === current);
+        if (i === current) link.setAttribute('aria-current', 'step');
+        else link.removeAttribute('aria-current');
+      });
+    };
+
+    window.addEventListener('scroll', updateChapters, { passive: true });
+    window.addEventListener('resize', updateChapters);
+    updateChapters();
+  }
+
   // ---- Random tilt on focus-area pills ----
   document.querySelectorAll('.work-tags li').forEach(tag => {
     const tilt = () => {
